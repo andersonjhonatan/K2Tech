@@ -107,7 +107,7 @@
 - Alcance até 29/11: Reels caixa (24/11) 173 / 2 compart. · Reels KFOOD (25/11) 118 / 1 salv. / 2 compart. · carrossel FAQ (27/11) 109 / 1 compart. · Reels POV BF (26/11) 12 · post-it fiado (25/11) 13 · carrossel BF (23/11) 9 · Reels Divina (28/11) 6 (1 dia) · post KORT dom (29/11) 5 (horas).
 - Leitura: Reels de dica (EDUCA) e Reels de produto com telas são os que mais alcançam; carrossel FAQ/CONVITE vai bem; imagem única e POV de humor foram os piores. Semana de 30/11: 2 Reels com telas reais de produto + 1 POV (só na quinta, regra do Reels leve), carrosséis em vez de imagem única em 2 dos 3 feeds.
 
-## Semana 30/11 a 05/12 (enviada ao Anderson em 29/11, aguardando aprovação)
+## Semana 30/11 a 05/12 (APROVADA pelo Anderson em 29/11 — "Aprovo"; legendas em semana-2026-11-30/legendas.md; links: KFOOD → /links, KFit → WhatsApp; telas do Sabor da Casa liberadas)
 | Dia | Formato | Pilar | Produto | Tema | Arquivos | Música |
 |---|---|---|---|---|---|---|
 | Seg 30/11 12h | Carrossel 6 (claro) | EDUCA | KLOJA | 3 frases que fazem a loja perder venda no WhatsApp | tresk-2026-11-30-1..6.jpg | — |
