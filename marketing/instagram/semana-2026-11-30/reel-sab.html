@@ -1,0 +1,68 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"><style>
+html,body,#stage{background:#FBF6EE}
+#stage{color:#2a1d14}
+#glow{background:radial-gradient(900px 900px at 85% 8%,rgba(214,69,46,.16) 0%,rgba(251,246,238,0) 60%),radial-gradient(800px 800px at 5% 95%,rgba(232,170,48,.18) 0%,rgba(251,246,238,0) 60%)}
+b{color:#C7402B}
+p{color:#5b4a3e}
+.step{color:#9a6b1f}.step i{background:#C7402B}
+.chip{background:#2a1d14;color:#FBF6EE}
+.phone{background:#2a1d14;box-shadow:0 50px 120px rgba(42,29,20,.3)}
+.cta{background:#C7402B;color:#fff}
+.mark{height:180px}
+.foot{color:#7d6b5d}
+.kf{display:flex;align-items:center;gap:24px;font-family:Poppins;font-weight:700;font-size:64px;margin-bottom:30px}
+.kf img{height:120px}
+</style></head><body><div id="stage"><div id="glow"></div>
+
+<div class="scene" id="s0" data-stagger=".9">
+ <div class="icon" data-in>🎙️😩</div>
+ <h1 data-in>Pedido por<br><b>áudio de<br>2 minutos?</b></h1>
+ <p data-in>Tem jeito melhor de vender comida. 3 passos 👇</p>
+</div>
+
+<div class="scene top sm" id="s1" data-stagger=".6">
+ <div class="step" data-in><i>1</i>O CLIENTE ABRE O LINK</div>
+ <h2 data-in style="margin-top:18px">E vê o <b>cardápio<br>do dia</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/1-inicio.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s2" data-stagger=".6">
+ <div class="step" data-in><i>2</i>ESCOLHE O PRATO</div>
+ <h2 data-in style="margin-top:18px">Foto, preço e<br><b>porção certinha</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/3-prato.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s3" data-stagger=".6">
+ <div class="step" data-in><i>3</i>MANDA O PEDIDO</div>
+ <h2 data-in style="margin-top:18px">Com nome, telefone<br><b>e tudo escrito</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/7-preenchido.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s4" data-stagger=".6">
+ <div class="chip" data-in>NA COZINHA</div>
+ <h2 data-in>O pedido chega<br><b>no painel</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/9-painel-pedidos.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s5" data-stagger=".6">
+ <div class="chip" data-in>NA COZINHA</div>
+ <h2 data-in>E o estoque baixa<br><b>sozinho, pela receita</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/11-painel-estoque.png"></div></div>
+</div>
+
+<div class="scene" id="s6" data-stagger=".7">
+ <img class="mark" src="mark-dark.png" data-in>
+ <div class="kf" data-in><img src="telas/kfood-mark.webp">KFOOD</div>
+ <h1 data-in style="font-size:84px">Cardápio e pedidos<br>pra quem <b>vende comida.</b></h1>
+ <div class="cta" data-in><div class="t">Chama no direct 💬</div><div class="s">@tresktecnologia · tresktecnologia.com.br</div></div>
+ <div class="foot" data-in><span>Telas reais · Sabor da Casa</span><span>Ibimirim · PE</span></div>
+</div>
+</div>
+<script>
+window.CFG={bpm:126,unit:2,scenes:[4,4,4,4,4,4,4],stagger:1,extra:(t,beat,pulse,SC)=>{
+  SC.forEach(([a,b],i)=>{const im=document.querySelector('#s'+i+' .pan'); if(!im) return;
+    const k=Math.max(0,Math.min(1,(beat-a-1.2)/2.6)); const sh=im.offsetHeight-im.parentNode.offsetHeight;
+    im.style.transform=`translateY(${-Math.max(0,sh)*0.5*k}px)`;});
+  if(beat>=24){const c=document.querySelector('#s6 .cta');c.style.boxShadow=`0 0 ${40+50*pulse}px rgba(199,64,43,${.2+.3*pulse})`;}
+}};
+</script><script src="engine.js"></script></body></html>

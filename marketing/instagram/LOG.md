@@ -15,7 +15,7 @@
 | 2026-11-23 12h | Carrossel 6 (EDUCA, visual claro) | Black Friday: 4 contas antes de dar desconto | public/instagram/tresk-2026-11-23-1..6.jpg | Publicado em 23/11 12h (media id 18132003976888809) |
 | 2026-11-24 19h | Reels de texto (EDUCA) | Você sabe quanto vendeu ontem? Fechar o caixa em 3 passos · 🎵 planejada Levitating – Dua Lipa, mas o Anderson TROCOU a música no app (achou "muito feminina, não parece música de marketing") | public/instagram/tresk-2026-11-24-reels.mp4 (+ -capa.jpg) | Publicado pelo Anderson 24/11 19h00 (media id 18121603442051615; https://www.instagram.com/reel/DgI-b2sML4d/) |
 | 2026-11-25 12h | Imagem única post-it (LEVE) | "Anota aí que sexta eu passo pra pagar" | public/instagram/tresk-2026-11-25.jpg | Publicado em 25/11 12h (media id 17994567402073524) |
-| 2026-11-26 19h | Reels POV/chat (LEVE) | POV: Black Friday no comércio do interior · 🎵 Kernkraft 400 – Zombie Nation (instrumental, 140 BPM; cenas a cada 8 batidas; abertura 11 batidas = 4,71 s) — trocada em 24/11 (era Xote da Alegria) | public/instagram/tresk-2026-11-26-reels.mp4 (+ -capa.jpg) | Aprovado pelo Anderson em 22/11; agendado |
+| 2026-11-26 19h | Reels POV/chat (LEVE) | POV: Black Friday no comércio do interior · 🎵 Kernkraft 400 – Zombie Nation (instrumental, 140 BPM; cenas a cada 8 batidas; abertura 11 batidas = 4,71 s) — trocada em 24/11 (era Xote da Alegria) | public/instagram/tresk-2026-11-26-reels.mp4 (+ -capa.jpg) | Publicado pelo Anderson no app em 26/11 (media id 18120542473802599; https://www.instagram.com/reel/DgOJwOfthU1/) |
 | 2026-11-27 12h | Carrossel 5 FAQ com mockup (CONVITE) | Quanto custa / prazo / tecnologia / fora de Ibimirim | public/instagram/tresk-2026-11-27-1..5.jpg | Aprovado pelo Anderson em 22/11; agendado |
 | 2026-11-28 19h | Reels com tela, visual claro (PROVA) | Case Divina Baby: loja virtual + PDV + crediário (Meu Crediário em breve) · 🎵 Spectre – Alan Walker (instrumental de 2015, 128 BPM; cenas a cada 8 batidas; abertura 10 batidas = 4,69 s) — trocada em 24/11 (era Velha Infância) | public/instagram/tresk-2026-11-28-reels.mp4 (+ -capa.jpg) | Aprovado pelo Anderson em 22/11; agendado |
 | 2026-11-23 10:07 | Story com enquete (publicado pelo Anderson no app) | Black Friday: sua loja vai entrar? | public/instagram/stories/tresk-story-2026-11-23-1.jpg | Publicado (story id 17978959671166220) |
@@ -46,6 +46,9 @@
 - Levitating – Dua Lipa (planejada 2026-11-24, recusada pelo Anderson: vocal feminino pop não combina com marketing da Tresk)
 - Kernkraft 400 – Zombie Nation (planejada 2026-11-26)
 - Spectre – Alan Walker (planejada 2026-11-28)
+- Greyhound – Swedish House Mafia (planejada 2026-12-01)
+- Tsunami – DVBBS & Borgeous (planejada 2026-12-03)
+- Pjanoo – Eric Prydz (planejada 2026-12-05)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -98,3 +101,19 @@
 - 2026-11-29 8h: story Bom dia (respeito) publicado via Windsor, media id 18123553943323498.
 - 2026-11-28 19h: Reels KLOJA (Divina Baby) publicado pelo Anderson no app, media id 18018835823987686, https://www.instagram.com/reel/DgTYO8Qthxp/
 - 2026-11-29 16h: post feed KORT (domingo, WhatsApp não para) publicado via Windsor, media id 17921657766534270. Pedido extra do Anderson.
+
+## 29/11 — Revisão semanal (Windsor, posts de 23 a 29/11)
+- Publicado pelo Anderson no app e não registrado antes: 2026-11-25 Reels KFOOD (comercial "Seu negócio de comida merece ir mais longe"), media id 17948497188084943, https://www.instagram.com/reel/DgLgR4ytkgb/ — alcance 118, 1 salv., 2 compart.
+- Alcance até 29/11: Reels caixa (24/11) 173 / 2 compart. · Reels KFOOD (25/11) 118 / 1 salv. / 2 compart. · carrossel FAQ (27/11) 109 / 1 compart. · Reels POV BF (26/11) 12 · post-it fiado (25/11) 13 · carrossel BF (23/11) 9 · Reels Divina (28/11) 6 (1 dia) · post KORT dom (29/11) 5 (horas).
+- Leitura: Reels de dica (EDUCA) e Reels de produto com telas são os que mais alcançam; carrossel FAQ/CONVITE vai bem; imagem única e POV de humor foram os piores. Semana de 30/11: 2 Reels com telas reais de produto + 1 POV (só na quinta, regra do Reels leve), carrosséis em vez de imagem única em 2 dos 3 feeds.
+
+## Semana 30/11 a 05/12 (enviada ao Anderson em 29/11, aguardando aprovação)
+| Dia | Formato | Pilar | Produto | Tema | Arquivos | Música |
+|---|---|---|---|---|---|---|
+| Seg 30/11 12h | Carrossel 6 (claro) | EDUCA | KLOJA | 3 frases que fazem a loja perder venda no WhatsApp | tresk-2026-11-30-1..6.jpg | — |
+| Ter 01/12 19h | Reels com tela (escuro) | PROVA | KORT | Cliente marca sozinho: link → horário → confirma + lado do dono | tresk-2026-12-01-reels.mp4 (+capa) | Greyhound – Swedish House Mafia (128 BPM) |
+| Qua 02/12 12h | Imagem única mockup | CONVITE | KFOOD | Seu cardápio num link, o pedido chega pronto (Sabor da Casa) | tresk-2026-12-02.jpg | — |
+| Qui 03/12 19h | Reels de texto POV | LEVE | KFit | POV: personal trainer em dezembro → KFit em breve | tresk-2026-12-03-reels.mp4 (+capa) | Tsunami – DVBBS & Borgeous (128 BPM) |
+| Sex 04/12 12h | Carrossel 5 (KLOJA preto/dourado) | PROVA | KLOJA | Case Divina Baby: crediário saiu do caderno + Meu Crediário | tresk-2026-12-04-1..5.jpg | — |
+| Sáb 05/12 19h | Reels com tela (creme KFOOD) | EDUCA | KFOOD | 3 passos pra vender comida pelo link (Sabor da Casa) | tresk-2026-12-05-reels.mp4 (+capa) | Pjanoo – Eric Prydz (126 BPM) |
+- Stories: stories/tresk-story-2026-11-30-1..3, 2026-12-01-1..3, 2026-12-02-1..3, 2026-12-03-1..3, 2026-12-04-1..3, 2026-12-05-1..2 (17). Fonte: marketing/instagram/semana-2026-11-30/ (stories.html; stories-final.html sem guias das figurinhas).

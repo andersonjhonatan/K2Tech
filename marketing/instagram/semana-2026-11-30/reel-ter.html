@@ -1,0 +1,54 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"></head><body><div id="stage"><div id="glow"></div>
+
+<div class="scene" id="s0" data-stagger=".9">
+ <div class="icon" data-in>📲</div>
+ <h1 data-in>Ainda marca<br>horário pelo<br><b>WhatsApp?</b></h1>
+ <p data-in>Olha como o cliente marca sozinho no <b style="color:#F5F5F7">KORT</b> 👇</p>
+</div>
+
+<div class="scene top sm" id="s1" data-stagger=".6">
+ <div class="step" data-in><i>1</i>ABRE O LINK</div>
+ <h2 data-in style="margin-top:18px">A página da<br><b>sua barbearia</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/publica.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s2" data-stagger=".6">
+ <div class="step" data-in><i>2</i>ESCOLHE O HORÁRIO</div>
+ <h2 data-in style="margin-top:18px">Só aparece<br><b>o que tá livre</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/horarios.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s3" data-stagger=".6">
+ <div class="step" data-in><i>3</i>CONFIRMA. PRONTO.</div>
+ <h2 data-in style="margin-top:18px">E ainda ganha<br><b>cartão fidelidade</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/fidelidade.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s4" data-stagger=".6">
+ <div class="chip" data-in>DO LADO DO DONO</div>
+ <h2 data-in>A agenda do dia<br><b>já organizada</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/agenda-dia.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s5" data-stagger=".6">
+ <div class="chip" data-in>DO LADO DO DONO</div>
+ <h2 data-in>Quanto entrou,<br><b>sem fazer conta</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/faturamento.png"></div></div>
+</div>
+
+<div class="scene" id="s6" data-stagger=".75">
+ <img class="mark" src="mark.png" data-in>
+ <h1 data-in style="font-size:104px">Isso é o<br><b>KORT.</b></h1>
+ <p data-in style="margin-top:24px">Agenda online para barbearias e salões.</p>
+ <div class="cta" data-in><div class="t" style="font-size:48px">kort.tresktecnologia.com.br</div><div class="s">Conheça · link na bio</div></div>
+ <div class="foot" data-in><span>Telas reais · dados de demonstração</span><span>@tresktecnologia</span></div>
+</div>
+</div>
+<script>
+window.CFG={bpm:128,unit:2,scenes:[4,4,4,4,4,4,4],stagger:1,extra:(t,beat,pulse,SC)=>{
+  SC.forEach(([a,b],i)=>{const im=document.querySelector('#s'+i+' .pan'); if(!im) return;
+    const k=Math.max(0,Math.min(1,(beat-a-1.2)/2.6)); const sh=im.offsetHeight-im.parentNode.offsetHeight;
+    im.style.transform=`translateY(${-Math.max(0,sh)*0.5*k}px)`;});
+  if(beat>=24){const c=document.querySelector('#s6 .cta');c.style.boxShadow=`0 0 ${40+50*pulse}px rgba(37,99,235,${.25+.35*pulse})`;}
+}};
+</script><script src="engine.js"></script></body></html>
