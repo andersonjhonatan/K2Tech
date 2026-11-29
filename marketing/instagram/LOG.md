@@ -96,3 +96,4 @@
 - 2026-11-28 16h: story case Divina Baby publicado via Windsor, media id 18026652647943743. Salvar no destaque Cases.
 - 2026-11-28: Reels KLOJA refeito NARRADO (voz ElevenLabs "Elvis", v3, gerada pelo Anderson) → public/instagram/tresk-2026-11-28-reels-narrado.mp4 (33,7 s; cenas cortadas nas pausas da fala; trilha leve sintetizada baixinha). Fonte: semana-2026-11-23/reel-sab-voz.html. Anderson: "falado fica mais bonito", quer voz animada.
 - 2026-11-29 8h: story Bom dia (respeito) publicado via Windsor, media id 18123553943323498.
+- 2026-11-28 19h: Reels KLOJA (Divina Baby) publicado pelo Anderson no app, media id 18018835823987686, https://www.instagram.com/reel/DgTYO8Qthxp/
