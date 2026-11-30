@@ -7,3 +7,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 |---|---|---|---|
 | 2026-11-28 | carinho | Que hoje sobre tempo para um abraço demorado e um café com quem te faz bem. | 18192564157366645 |
 | 2026-11-29 | respeito | Escute os mais velhos com calma: cada cabelo branco guarda um caminho que abriu espaço pra você. | 18123553943323498 |
+| 2026-11-30 | deus | Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele. (SALMOS 118:24) | 18030244082922268 |

@@ -117,3 +117,5 @@
 | Sex 04/12 12h | Carrossel 5 (KLOJA preto/dourado) | PROVA | KLOJA | Case Divina Baby: crediário saiu do caderno + Meu Crediário | tresk-2026-12-04-1..5.jpg | — |
 | Sáb 05/12 19h | Reels com tela (creme KFOOD) | EDUCA | KFOOD | 3 passos pra vender comida pelo link (Sabor da Casa) | tresk-2026-12-05-reels.mp4 (+capa) | Pjanoo – Eric Prydz (126 BPM) |
 - Stories: stories/tresk-story-2026-11-30-1..3, 2026-12-01-1..3, 2026-12-02-1..3, 2026-12-03-1..3, 2026-12-04-1..3, 2026-12-05-1..2 (17). Fonte: marketing/instagram/semana-2026-11-30/ (stories.html; stories-final.html sem guias das figurinhas).
+
+- 2026-11-30 8h: story Bom dia (deus, SALMOS 118:24) publicado via Windsor, media id 18030244082922268.
