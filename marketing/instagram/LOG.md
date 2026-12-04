@@ -40,6 +40,12 @@
 - Músicas dos Reels: INSTRUMENTAIS, animadas, com cara de comercial/divulgação. Nada de pop com vocal feminino (Levitating foi recusada).
 - Legendas: no máximo 5 hashtags (limite do Instagram desde dez/2025). Base: #tresktecnologia #ibimirim #sertaodepernambuco + 2 do tema.
 
+## Regra do Anderson (04/12) — FOCO TOTAL NO KFOOD (fim de ano / Natal)
+- [04/12] "Vamos falar essa semana do KFOOD, só de KFOOD": fim de ano e Natal, muita gente faz pratos bonitos e comidas gostosas por encomenda. O KFOOD tem que aparecer forte e bem abrangente.
+- Vale a partir de sex 04/12 e para TODA a semana de 07 a 12/12: feed, Reels e stories só de KFOOD (pausa o dia fixo de KLOJA/KORT/KFit nessa semana). Continua valendo "um produto por vez" (nada de misturar produtos).
+- Ângulos para cobrir: encomendas de Natal e Ano-Novo (ceia, peru/chester, tortas, bolos, panetone caseiro, salgados, doces, marmitas de fim de ano), cardápio do dia x encomendas com data marcada, quem vende pelo Instagram/WhatsApp, confeiteiras, salgadeiras, marmitarias, lanchonetes; telas reais do Sabor da Casa (cardápio, prato, pedido, painel, encomendas, estoque, relatórios).
+- Adiados para depois da semana do KFOOD: carrossel KLOJA "3 frases" (tresk-2026-11-30-*), carrossel case Divina Baby (tresk-2026-12-04-*) e Reels KORT (tresk-2026-12-01-reels.mp4).
+
 ## Músicas já usadas
 - Believer – Imagine Dragons (2026-11-21)
 - What You Waiting For? – Gwen Stefani (preparada em 2026-11-21, não usada)
