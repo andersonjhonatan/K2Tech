@@ -7,7 +7,7 @@ export const siteConfig = {
   name: "TresK Tecnologia",
   title: "TresK Tecnologia | Sistemas, sites e produtos digitais",
   description:
-    "A TresK Tecnologia desenvolve sistemas sob medida, sites e produtos digitais, como o Kort, a agenda online para barbearias.",
+    "A TresK Tecnologia desenvolve sistemas sob medida, sites e produtos digitais: Kort (barbearias), KFOOD (comida), KFit (personal trainers) e KLOJA (lojas).",
   siteUrl: configuredSiteUrl || "https://tresktecnologia.com.br",
   instagramUrl: "https://instagram.com/tresktecnologia",
   instagramHandle: "@tresktecnologia",
@@ -20,4 +20,14 @@ export const siteConfig = {
   kortUrl: "https://kort.tresktecnologia.com.br",
   /** Troque para true quando o site do Kort estiver no ar: aí o link para ele aparece. */
   kortLive: true as boolean,
+  /** Produto da TresK para quem vende comida (restaurantes, marmitas, encomendas). */
+  kfoodUrl: "https://kfood.tresktecnologia.com.br",
+  /** Troque para true quando o site do KFOOD estiver no ar. Até lá o botão abre o WhatsApp. */
+  kfoodLive: false as boolean,
+  /** Produto da TresK para personal trainers e studios. */
+  kfitUrl: "https://kfit.tresktecnologia.com.br",
+  /** Troque para true quando o site do KFit estiver no ar. Até lá o botão abre o WhatsApp. */
+  kfitLive: false as boolean,
+  /** Produto da TresK para lojas (ERP + CRM com crediário). A página fica neste site. */
+  klojaPath: "/kloja",
 } as const;

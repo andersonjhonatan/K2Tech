@@ -48,7 +48,7 @@ const faqs = [
 ];
 
 const menuLinks = [
-  ["#produtos", "Kort para barbearias"],
+  ["#produtos", "Produtos da TresK"],
   ["#sobre", "Sobre a empresa"],
   ["#servicos", "Soluções"],
   ["#projetos", "Projetos"],
@@ -69,6 +69,55 @@ function whatsappLink(message: string) {
 }
 
 const kortWhatsappUrl = whatsappLink("Olá, vim pelo site da TresK Tecnologia e quero conhecer o Kort para a minha barbearia.");
+
+type OtherProduct = {
+  key: "kfood" | "kfit" | "kloja";
+  name: string;
+  segment: string;
+  headline: string;
+  text: string;
+  features: string[];
+  href: string;
+  external: boolean;
+  cta: string;
+};
+
+/** Os outros produtos da TresK. Cada um tem o próprio site; enquanto ele não está no ar, o botão abre o WhatsApp. */
+const otherProducts: OtherProduct[] = [
+  {
+    key: "kfood",
+    name: "KFOOD",
+    segment: "Para quem vende comida",
+    headline: "Cardápio, pedidos e encomendas num link só.",
+    text: "Restaurantes, marmitarias, confeiteiras e quem vende por encomenda recebem pedidos pelo link, com o estoque baixando sozinho.",
+    features: ["Cardápio do dia e encomendas com data", "Painel de pedidos e estoque", "Relatórios de vendas"],
+    href: siteConfig.kfoodLive ? siteConfig.kfoodUrl : whatsappLink("Olá, vim pelo site da TresK Tecnologia e quero conhecer o KFOOD."),
+    external: true,
+    cta: siteConfig.kfoodLive ? "Ver o site do KFOOD" : "Quero conhecer o KFOOD",
+  },
+  {
+    key: "kfit",
+    name: "KFit",
+    segment: "Para personal trainers e studios",
+    headline: "Treinos, alunos e mensalidades com a sua marca.",
+    text: "O personal monta as fichas, acompanha a evolução e as mensalidades, e o aluno treina pelo app com o logo do studio.",
+    features: ["App do aluno com a sua marca", "Fichas, avaliações e agenda", "Assistente com IA"],
+    href: siteConfig.kfitLive ? siteConfig.kfitUrl : whatsappLink("Olá, vim pelo site da TresK Tecnologia e quero conhecer o KFit."),
+    external: true,
+    cta: siteConfig.kfitLive ? "Ver o site do KFit" : "Quero conhecer o KFit",
+  },
+  {
+    key: "kloja",
+    name: "KLOJA",
+    segment: "Para lojas",
+    headline: "Loja, PDV e crediário no mesmo sistema.",
+    text: "Venda no balcão e na loja online, controle o estoque e o crediário, e o cliente acompanha as parcelas pelo celular.",
+    features: ["PDV, estoque e loja online", "Crediário com app do cliente", "Nota fiscal (NFC-e)"],
+    href: siteConfig.klojaPath,
+    external: false,
+    cta: "Conhecer o KLOJA",
+  },
+];
 
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
   return <span className={diagonal ? "arrow diagonal" : "arrow"}>↗</span>;
@@ -110,7 +159,7 @@ export default function Home() {
       <header className="site-header container">
         <a className="brand" href="#inicio" aria-label="TresK Tecnologia, início"><TreskLogo /></a>
         <nav className="desktop-nav" aria-label="Navegação principal">
-          <a href="#produtos">Kort</a>
+          <a href="#produtos">Produtos</a>
           <a href="#sobre">Sobre</a>
           <a href="#servicos">Soluções</a>
           <a href="#projetos">Projetos</a>
@@ -168,7 +217,7 @@ export default function Home() {
       </section>
 
       <section id="produtos" className="products container">
-        <div className="section-label"><span>01</span><i /> KORT · PRODUTO DA TRESK</div>
+        <div className="section-label"><span>01</span><i /> PRODUTOS DA TRESK</div>
         <article className="kort-card">
           <div className="kort-copy">
             <span className="kort-name"><KortIcon />Kort</span>
@@ -184,6 +233,22 @@ export default function Home() {
             {kortFeatures.map((feature) => <li key={feature}><b>✓</b>{feature}</li>)}
           </ul>
         </article>
+        <div className="product-grid">
+          {otherProducts.map((product) => (
+            <article key={product.key} className={`product-card product-${product.key}`}>
+              <small className="product-segment">{product.segment}</small>
+              <span className="product-name">{product.name}</span>
+              <h3>{product.headline}</h3>
+              <p>{product.text}</p>
+              <ul>
+                {product.features.map((feature) => <li key={feature}><b>✓</b>{feature}</li>)}
+              </ul>
+              {product.external
+                ? <a className="product-link" href={product.href} target="_blank" rel="noreferrer">{product.cta} <Arrow /></a>
+                : <Link className="product-link" href={product.href}>{product.cta} <Arrow /></Link>}
+            </article>
+          ))}
+        </div>
       </section>
 
       <section id="sobre" className="about section-space">
@@ -321,7 +386,7 @@ export default function Home() {
             <h3>Solicite um orçamento</h3>
             <label>SEU NOME<input name="name" required placeholder="Como podemos te chamar?" /></label>
             <label>EMPRESA<input name="company" placeholder="Nome da sua empresa ou marca" /></label>
-            <label>O QUE VOCÊ PRECISA?<select name="need" required defaultValue=""><option value="" disabled>Selecione uma opção</option><option>Sistema sob medida</option><option>Site institucional</option><option>Loja ou página de venda</option><option>Aplicativo</option><option>Automação ou integração</option><option>Convite interativo</option><option>Kort (agenda para barbearia)</option><option>Ainda não sei</option></select></label>
+            <label>O QUE VOCÊ PRECISA?<select name="need" required defaultValue=""><option value="" disabled>Selecione uma opção</option><option>Sistema sob medida</option><option>Site institucional</option><option>Loja ou página de venda</option><option>Aplicativo</option><option>Automação ou integração</option><option>Convite interativo</option><option>Kort (agenda para barbearia)</option><option>KFOOD (cardápio e pedidos)</option><option>KFit (personal trainer)</option><option>KLOJA (sistema para loja)</option><option>Ainda não sei</option></select></label>
             <label>CONTE UM POUCO<textarea name="message" required placeholder="Descreva o que você quer resolver" rows={4} /></label>
             <button className="button button-primary" type="submit">Enviar pelo WhatsApp <Arrow /></button>
             <p className="form-privacy">Ao enviar, a mensagem abre no seu WhatsApp, pronta para mandar à TresK Tecnologia.</p>
@@ -338,7 +403,7 @@ export default function Home() {
               <p>Sistemas, sites e produtos digitais para empresas que querem crescer com organização e segurança.</p>
             </div>
             <nav aria-label="Empresa"><h4>Empresa</h4><a href="#sobre">Sobre</a><a href="#processo">Como trabalhamos</a><a href="#duvidas">Perguntas frequentes</a></nav>
-            <nav aria-label="Soluções"><h4>Soluções</h4><a href="#servicos">Serviços</a><a href="#produtos">Kort</a><a href="#projetos">Projetos</a><a href="#contato">Orçamento</a></nav>
+            <nav aria-label="Soluções"><h4>Soluções</h4><a href="#servicos">Serviços</a><a href="#produtos">Produtos</a><a href="#projetos">Projetos</a><a href="#contato">Orçamento</a></nav>
             <nav aria-label="Contato"><h4>Contato</h4><a href={siteConfig.whatsappUrl} target="_blank" rel="noreferrer">{siteConfig.phoneDisplay}</a><a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a><a href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">{siteConfig.instagramHandle}</a></nav>
           </div>
           <div className="site-footer-bottom">
