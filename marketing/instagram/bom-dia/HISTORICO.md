@@ -9,3 +9,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-11-29 | respeito | Escute os mais velhos com calma: cada cabelo branco guarda um caminho que abriu espaço pra você. | 18123553943323498 |
 | 2026-11-30 | deus | Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele. (SALMOS 118:24) | 18030244082922268 |
 | 2026-12-03 | respeito | Respeitar é ouvir até o fim, mesmo quando a gente pensa diferente. Que hoje sobre paciência pra isso. | 18090085307650766 |
+| 2026-12-04 | deus | Entrega o teu caminho ao Senhor; confia nele, e ele tudo fará. (SALMOS 37:5) | 18159668569534163 |

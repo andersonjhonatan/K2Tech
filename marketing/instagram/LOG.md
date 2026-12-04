@@ -126,3 +126,4 @@
 - 2026-12-01: Reels KFit publicado pelo Anderson no app (comercial próprio "KFIT — Tecnologia que transforma a experiência fitness"), media id 18478968385190876, https://www.instagram.com/reel/DgZ_B6Mh6Wd/ — alcance 134 até 03/12. O Reels KORT de terça (tresk-2026-12-01-reels.mp4) não aparece publicado.
 - 2026-12-03 10:01: story post-it KFit (stories/tresk-story-2026-12-03-1.jpg) publicado via Windsor, media id 18139285153586332.
 - 2026-12-03 18:45: Reels POV KFit (tresk-2026-12-03-reels.mp4) enviado ao Anderson para publicar às 19h (🎵 Tsunami – DVBBS & Borgeous). Media id a registrar quando aparecer no Windsor.
+- 2026-12-04 8h: story Bom dia (deus, SALMOS 37:5) publicado via Windsor, media id 18159668569534163.
