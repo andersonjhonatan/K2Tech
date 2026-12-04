@@ -128,3 +128,4 @@
 - 2026-12-03 18:45: Reels POV KFit (tresk-2026-12-03-reels.mp4) enviado ao Anderson para publicar às 19h (🎵 Tsunami – DVBBS & Borgeous). Media id a registrar quando aparecer no Windsor.
 - 2026-12-04 8h: story Bom dia (deus, SALMOS 37:5) publicado via Windsor, media id 18159668569534163.
 - 2026-12-04: Reels KFit POV NARRADO (voz ElevenLabs Elvis v3 gerada pelo Anderson, uma voz só) → public/instagram/tresk-2026-12-03-reels-narrado.mp4 (43,6 s com abertura; cenas cortadas nas pausas da fala; balões entram junto com cada frase; voz normalizada a -14 LUFS, sem trilha). Fonte: semana-2026-11-30/reel-qui-voz.html + voz-kfit-elevenlabs.mp3.
+- 2026-12-04: Reels KFit POV NARRADO publicado pelo Anderson no app, media id 18110518853363894, https://www.instagram.com/reel/DghtlKRMUUe/
