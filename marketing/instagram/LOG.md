@@ -137,3 +137,4 @@
 - 2026-12-04: Reels KFit POV NARRADO publicado pelo Anderson no app, media id 18110518853363894, https://www.instagram.com/reel/DghtlKRMUUe/
 - 2026-12-04 12:00: imagem KFOOD (tresk-2026-12-02.jpg, CONVITE, "Seu cardápio num link") publicada via Windsor no lugar do carrossel KLOJA da Divina (regra do foco KFOOD de 04/12), media id 18099225212446308, com alt text.
 - 2026-12-04 12:30: story aviso do post KFOOD (stories/tresk-story-2026-12-02-3.jpg) publicado via Windsor no lugar do story do case Divina (foco KFOOD), media id 18020330621985497.
+- 2026-12-05 8h: story Bom dia (motivacao, "Porta aberta cedo, café passado...") publicado via Windsor, media id 18116931344197658.
