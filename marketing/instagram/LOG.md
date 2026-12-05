@@ -140,3 +140,4 @@
 - 2026-12-05 8h: story Bom dia (motivacao, "Porta aberta cedo, café passado...") publicado via Windsor, media id 18116931344197658.
 - 2026-12-05 11:00: story humor sábado KFOOD (stories/tresk-story-2026-12-05-1.jpg) publicado via Windsor, media id 17888071602652356.
 - 2026-12-05 17:00: story aviso do Reels KFOOD das 19h (stories/tresk-story-2026-12-05-2.jpg) publicado via Windsor, media id 17965599453000078.
+- 2026-12-05 18:45: Reels KFOOD (tresk-2026-12-05-reels.mp4, 🎵 Pjanoo – Eric Prydz) enviado ao Anderson para publicar às 19h. Media id a registrar quando aparecer no Windsor.
