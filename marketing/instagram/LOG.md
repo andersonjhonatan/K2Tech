@@ -139,3 +139,4 @@
 - 2026-12-04 12:30: story aviso do post KFOOD (stories/tresk-story-2026-12-02-3.jpg) publicado via Windsor no lugar do story do case Divina (foco KFOOD), media id 18020330621985497.
 - 2026-12-05 8h: story Bom dia (motivacao, "Porta aberta cedo, café passado...") publicado via Windsor, media id 18116931344197658.
 - 2026-12-05 11:00: story humor sábado KFOOD (stories/tresk-story-2026-12-05-1.jpg) publicado via Windsor, media id 17888071602652356.
+- 2026-12-05 17:00: story aviso do Reels KFOOD das 19h (stories/tresk-story-2026-12-05-2.jpg) publicado via Windsor, media id 17965599453000078.
