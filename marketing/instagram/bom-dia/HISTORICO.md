@@ -11,3 +11,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-03 | respeito | Respeitar é ouvir até o fim, mesmo quando a gente pensa diferente. Que hoje sobre paciência pra isso. | 18090085307650766 |
 | 2026-12-04 | deus | Entrega o teu caminho ao Senhor; confia nele, e ele tudo fará. (SALMOS 37:5) | 18159668569534163 |
 | 2026-12-05 | motivacao | Porta aberta cedo, café passado e fé no trabalho. Cada cliente atendido com capricho é um tijolo do seu sonho. | 18116931344197658 |
+| 2026-12-06 | carinho | Mande hoje uma mensagem pra quem sempre pergunta se você chegou bem. Cuidado também se devolve. | 18132488993511084 |
