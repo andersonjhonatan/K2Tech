@@ -1,0 +1,73 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"><style>
+html,body,#stage{background:#FBF6EE}
+#stage{color:#2a1d14}
+#glow{background:radial-gradient(900px 900px at 85% 8%,rgba(214,69,46,.16) 0%,rgba(251,246,238,0) 60%),radial-gradient(800px 800px at 5% 95%,rgba(46,125,70,.16) 0%,rgba(251,246,238,0) 60%)}
+b{color:#C7402B}
+p{color:#5b4a3e}
+.step{color:#9a6b1f}.step i{background:#C7402B}
+.chip{background:#2a1d14;color:#FBF6EE}
+.phone{background:#2a1d14;box-shadow:0 50px 120px rgba(42,29,20,.3)}
+.cta{background:#C7402B;color:#fff}
+.mark{height:180px}
+.foot{color:#7d6b5d}
+.kf{display:flex;align-items:center;gap:24px;font-family:Poppins;font-weight:700;font-size:64px;margin-bottom:30px}
+.kf img{height:120px}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow span{position:absolute;font-size:44px;opacity:.5}
+.tree{font-size:200px;align-self:flex-start;margin-bottom:30px}
+</style></head><body><div id="stage"><div id="glow"></div><div class="snow" id="snow"></div>
+
+<div class="scene" id="s0" data-stagger=".9">
+ <div class="tree" data-in>🎄🎙️</div>
+ <h1 data-in>Encomenda<br>de Natal ainda<br>chega por <b>áudio?</b></h1>
+ <p data-in>No KFOOD ela chega assim 👇</p>
+</div>
+
+<div class="scene top sm" id="s1" data-stagger=".6">
+ <div class="step" data-in><i>1</i>O CLIENTE ABRE SEU LINK</div>
+ <h2 data-in style="margin-top:18px">E escolhe: <b>pra hoje</b><br>ou <b>encomenda com data</b></h2>
+ <div class="phone" data-in><div class="scr"><img src="telas/1-inicio.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s2" data-stagger=".6">
+ <div class="step" data-in><i>2</i>ESCOLHE O PRATO</div>
+ <h2 data-in style="margin-top:18px">Foto, preço e<br><b>porção certinha</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/3-prato.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s3" data-stagger=".6">
+ <div class="step" data-in><i>3</i>CONFIRMA</div>
+ <h2 data-in style="margin-top:18px">Nome, telefone e<br><b>tudo por escrito</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/7-preenchido.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s4" data-stagger=".6">
+ <div class="chip" data-in>NO SEU PAINEL</div>
+ <h2 data-in>Você <b>aceita ou recusa</b><br>cada encomenda</h2>
+ <div class="phone" data-in><div class="scr"><img src="telas/10-painel-encomendas.png"></div></div>
+</div>
+
+<div class="scene" id="s5" data-stagger=".9">
+ <div class="icon" data-in>📦✅</div>
+ <h2 data-in>Aceitou?<br>O estoque já fica<br><b>reservado</b> pra ela.</h2>
+ <p data-in>Nada de faltar recheio no dia 24. 😅</p>
+</div>
+
+<div class="scene" id="s6" data-stagger=".7">
+ <img class="mark" src="mark-dark.png" data-in>
+ <div class="kf" data-in><img src="telas/kfood-mark.webp">KFOOD</div>
+ <h1 data-in style="font-size:84px">Encomendas de Natal<br><b>pelo link.</b> 🎄</h1>
+ <div class="cta" data-in><div class="t">Chama no direct 💬</div><div class="s">@tresktecnologia · tresktecnologia.com.br</div></div>
+ <div class="foot" data-in><span>Telas reais · Sabor da Casa</span><span>Ibimirim · PE</span></div>
+</div>
+</div>
+<script>
+const sn=document.getElementById('snow');const fl=[];for(let i=0;i<18;i++){const s=document.createElement('span');s.textContent=i%3?'❄':'✨';s.style.left=(i*61%1000)+'px';sn.appendChild(s);fl.push([s,(i*137)%1920,40+(i*23)%60]);}
+window.CFG={bpm:120,unit:2,scenes:[4,4,4,4,4,4,6],stagger:1,extra:(t,beat,pulse,SC)=>{
+  fl.forEach(([s,y0,v])=>{s.style.top=((y0+v*t)%2000-60)+'px';});
+  SC.forEach(([a,b],i)=>{const im=document.querySelector('#s'+i+' .pan'); if(!im) return;
+    const k=Math.max(0,Math.min(1,(beat-a-1.2)/2.6)); const sh=im.offsetHeight-im.parentNode.offsetHeight;
+    im.style.transform=`translateY(${-Math.max(0,sh)*0.45*k}px)`;});
+  if(beat>=24){const c=document.querySelector('#s6 .cta');c.style.boxShadow=`0 0 ${40+50*pulse}px rgba(199,64,43,${.2+.3*pulse})`;}
+}};
+</script><script src="engine.js"></script></body></html>

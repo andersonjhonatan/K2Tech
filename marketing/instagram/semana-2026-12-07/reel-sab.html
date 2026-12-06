@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"><style>
+#glow{background:radial-gradient(900px 900px at 85% 10%,#5a1e14 0%,rgba(11,11,12,0) 60%),radial-gradient(800px 800px at 8% 95%,#173072 0%,rgba(11,11,12,0) 60%)}
+b{color:#F0795F}
+.chip{background:#C7402B;color:#fff}
+.step{color:#F0C27A}.step i{background:#C7402B}
+.big{font-family:Poppins;font-weight:700;font-size:150px;line-height:1;margin-bottom:24px}
+.kf{display:flex;align-items:center;gap:24px;font-family:Poppins;font-weight:700;font-size:64px;margin-bottom:30px}
+.kf img{height:120px}
+.mark{height:170px}
+.cta{background:#C7402B}
+.tl{font-size:34px;letter-spacing:.16em;color:#F0C27A;font-weight:700;margin-bottom:20px}
+</style></head><body><div id="stage"><div id="glow"></div>
+
+<div class="scene" id="s0" data-stagger=".8">
+ <div class="lbl" data-in>CASE REAL · IBIMIRIM</div>
+ <h1 data-in>Por dentro do<br>painel de quem<br><b>vende comida.</b> 🍲</h1>
+ <p data-in>O Sabor da Casa, da cozinha da Vanuza, usa o <b style="color:#fff">KFOOD</b>.</p>
+</div>
+
+<div class="scene top sm" id="s1" data-stagger=".6">
+ <div class="tl" data-in>O CLIENTE VÊ</div>
+ <h2 data-in>"O que vai<br>ser <b>hoje?</b>"</h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/1-inicio.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s2" data-stagger=".6">
+ <div class="tl" data-in>A VANUZA VÊ</div>
+ <h2 data-in>O pedido chega<br><b>com tudo escrito</b></h2>
+ <div class="phone" data-in><div class="scr"><img src="telas/9-painel-pedidos.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s3" data-stagger=".6">
+ <div class="tl" data-in>NO MESMO PAINEL</div>
+ <h2 data-in>Encomendas<br><b>com data marcada</b></h2>
+ <div class="phone" data-in><div class="scr"><img src="telas/10-painel-encomendas.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s4" data-stagger=".6">
+ <div class="tl" data-in>NA DESPENSA</div>
+ <h2 data-in>O estoque baixa<br><b>pela receita</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/11-painel-estoque.png"></div></div>
+</div>
+
+<div class="scene top sm" id="s5" data-stagger=".6">
+ <div class="tl" data-in>NO FIM DO DIA</div>
+ <h2 data-in>Quanto vendeu,<br><b>sem fazer conta</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/12-painel-relatorios.png"></div></div>
+</div>
+
+<div class="scene" id="s6" data-stagger=".7">
+ <img class="mark" src="mark.png" data-in>
+ <div class="kf" data-in><img src="telas/kfood-mark.webp">KFOOD</div>
+ <h1 data-in style="font-size:86px">Seu cardápio, seus<br>pedidos e encomendas<br><b>num lugar só.</b></h1>
+ <div class="cta" data-in><div class="t">Quer o seu? Chama no direct 💬</div><div class="s">@tresktecnologia · tresktecnologia.com.br</div></div>
+ <div class="foot" data-in><span>Telas reais · Sabor da Casa</span><span>Ibimirim · PE</span></div>
+</div>
+</div>
+<script>
+window.CFG={bpm:137,unit:2,scenes:[4,4,4,4,4,4,5],stagger:1,extra:(t,beat,pulse,SC)=>{
+  SC.forEach(([a,b],i)=>{const im=document.querySelector('#s'+i+' .pan'); if(!im) return;
+    const k=Math.max(0,Math.min(1,(beat-a-1.2)/2.4)); const sh=im.offsetHeight-im.parentNode.offsetHeight;
+    im.style.transform=`translateY(${-Math.max(0,sh)*0.4*k}px)`;});
+  if(beat>=24){const c=document.querySelector('#s6 .cta');c.style.boxShadow=`0 0 ${40+50*pulse}px rgba(199,64,43,${.25+.35*pulse})`;}
+}};
+</script><script src="engine.js"></script></body></html>

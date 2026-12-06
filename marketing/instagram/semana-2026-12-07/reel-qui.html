@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"><style>
+.pov{align-self:flex-start;background:#F5F5F7;color:#0B0B0C;font-family:Poppins;font-weight:700;font-size:44px;border-radius:18px;padding:10px 26px;margin-bottom:34px;transform:rotate(-2deg)}
+.msg{align-self:flex-start;max-width:880px;background:#1f2a44;border-radius:44px 44px 44px 10px;padding:38px 46px;font-size:56px;line-height:1.22;font-weight:600}
+.msg small{display:block;font-size:28px;letter-spacing:.12em;color:#9fb3d9;font-weight:700;margin-bottom:12px}
+.audio{display:flex;align-items:center;gap:26px}
+.audio .pl{width:90px;height:90px;border-radius:50%;background:#2563EB;display:flex;align-items:center;justify-content:center;font-size:44px}
+.audio .w{display:flex;gap:7px;align-items:center;height:90px}
+.audio .w i{display:block;width:9px;border-radius:5px;background:#9fb3d9}
+.audio .tm{font-size:40px;color:#9fb3d9}
+.side{font-size:48px;color:#c9cad1;margin-top:46px;line-height:1.35}
+.emoji{font-size:170px;margin-top:40px;align-self:center}
+.kf{display:flex;align-items:center;gap:24px;font-family:Poppins;font-weight:700;font-size:64px;margin-bottom:30px}
+.kf img{height:120px}
+.mark{height:170px}
+</style></head><body><div id="stage"><div id="glow"></div>
+
+<div class="scene" id="s0" data-stagger=".8">
+ <div class="pov" data-in>POV:</div>
+ <h1 data-in>você vende<br><b>comida</b> em<br>dezembro 🎄</h1>
+</div>
+
+<div class="scene" id="s1" data-stagger="1">
+ <div class="msg" data-in><small>CLIENTE</small>Quanto é a torta? E a grande? E a média? E se for metade frango, metade camarão? 🤔</div>
+ <p class="side" data-in>14 mensagens depois…<br><b>nenhum pedido.</b> 🫠</p>
+</div>
+
+<div class="scene" id="s2" data-stagger="1">
+ <div class="msg" data-in><small>CLIENTE</small>Separa 50 coxinhas pro dia 24 que depois eu confirmo 🙏</div>
+ <p class="side" data-in>Ela não confirmou.<br>As coxinhas: <b>prontas.</b> 🥲</p>
+</div>
+
+<div class="scene" id="s3" data-stagger="1">
+ <div class="msg" data-in><small>CLIENTE</small><div class="audio"><div class="pl">▶</div><div class="w" id="wave"></div><div class="tm">3:47</div></div></div>
+ <p class="side" data-in>Áudio de 3 minutos<br>pra pedir <b>um pudim.</b> 🍮</p>
+</div>
+
+<div class="scene" id="s4" data-stagger="1">
+ <div class="msg" data-in><small>CLIENTE · DIA 23, 23h58</small>Ainda dá tempo de encomendar a ceia? 🎅</div>
+ <div class="emoji" data-in>😵‍💫</div>
+</div>
+
+<div class="scene" id="s5" data-stagger=".9">
+ <h2 data-in>E se a encomenda<br>já chegasse <b>escrita,<br>com data</b> e telefone?</h2>
+ <p data-in>E você só tivesse que aceitar ou recusar. ✅</p>
+</div>
+
+<div class="scene top sm" id="s6" data-stagger=".6">
+ <div class="chip" data-in>TELA REAL · SABOR DA CASA</div>
+ <h2 data-in>É assim no <b>KFOOD.</b></h2>
+ <div class="phone" data-in><div class="scr"><img src="telas/9-painel-pedidos.png"></div></div>
+</div>
+
+<div class="scene" id="s7" data-stagger=".5">
+ <img class="mark" src="mark.png" data-in>
+ <div class="kf" data-in><img src="telas/kfood-mark.webp">KFOOD</div>
+ <h1 data-in style="font-size:88px">Cardápio e<br>encomendas <b>pelo link.</b></h1>
+ <p data-in>Marca aquela amiga que vende comida 😂</p>
+ <div class="cta" data-in data-pulse=".03"><div class="t">Chama no direct 💬</div><div class="s">@tresktecnologia</div></div>
+</div>
+</div>
+<script>
+const w=document.getElementById('wave');for(let i=0;i<26;i++){const b=document.createElement('i');b.style.height=(20+((i*37)%60))+'px';w.appendChild(b);}
+window.CFG={bpm:132,unit:2,scenes:[4,4,4,4,4,4,4,5],stagger:1};
+</script><script src="engine.js"></script></body></html>

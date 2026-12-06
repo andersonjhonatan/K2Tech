@@ -55,6 +55,9 @@
 - Greyhound – Swedish House Mafia (planejada 2026-12-01)
 - Tsunami – DVBBS & Borgeous (planejada 2026-12-03)
 - Pjanoo – Eric Prydz (planejada 2026-12-05)
+- Sleigh Ride – Leroy Anderson (planejada 2026-12-08)
+- Popcorn – Hot Butter (planejada 2026-12-10)
+- Children – Robert Miles (planejada 2026-12-12)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -142,3 +145,20 @@
 - 2026-12-05 17:00: story aviso do Reels KFOOD das 19h (stories/tresk-story-2026-12-05-2.jpg) publicado via Windsor, media id 17965599453000078.
 - 2026-12-05 18:45: Reels KFOOD (tresk-2026-12-05-reels.mp4, 🎵 Pjanoo – Eric Prydz) enviado ao Anderson para publicar às 19h. Media id a registrar quando aparecer no Windsor.
 - 2026-12-06 08:00: story Bom dia (carinho) (bom-dia/tresk-bomdia-2026-12-06.jpg) publicado via Windsor, media id 18132488993511084.
+
+## 06/12 — Revisão semanal (Windsor, posts de 30/11 a 06/12)
+- Alcance até 06/12: Reels KFit comercial do Anderson (01/12) 136 / 2 compart. · Reels POV KFit narrado (04/12) 54 / 1 compart. · imagem KFOOD "cardápio num link" (04/12) 7. Referência das semanas anteriores: Reels caixa 174, Reels KFOOD comercial 118, carrossel FAQ 110.
+- O Reels KFOOD de sáb 05/12 (tresk-2026-12-05-reels.mp4) ainda não aparece no Windsor (media id a registrar).
+- Leitura: Reels com telas/comercial de produto e carrossel FAQ seguem puxando o alcance; imagem única continua a pior. Semana de 07/12: 2 Reels com telas reais + 1 POV, carrossel FAQ de volta na sexta, imagem única só no post-it de humor (quarta).
+
+## Semana 07 a 12/12 — SÓ KFOOD (regra de 04/12) — enviada ao Anderson em 06/12, AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-12-07/
+| Dia | Formato | Pilar | Tema | Arquivos | Música |
+|---|---|---|---|---|---|
+| Seg 07/12 12h | Carrossel 6 (claro) | EDUCA | 4 combinados antes de aceitar encomenda de Natal | tresk-2026-12-07-1..6.jpg | — |
+| Ter 08/12 19h | Reels com tela (creme KFOOD) | CONVITE | Encomenda de Natal pelo link, passo a passo | tresk-2026-12-08-reels.mp4 (+capa) | Sleigh Ride – Leroy Anderson (~120 BPM) |
+| Qua 09/12 12h | Imagem única post-it | LEVE | "Dá pra fazer um pavê pra ceia?" (24/12, 22h47) | tresk-2026-12-09.jpg | — |
+| Qui 10/12 19h | Reels de texto POV | LEVE | POV: você vende comida em dezembro | tresk-2026-12-10-reels.mp4 (+capa) | Popcorn – Hot Butter (~132 BPM) |
+| Sex 11/12 12h | Carrossel 5 FAQ (creme + telas) | CONVITE | "Como funciona esse tal de KFOOD?" | tresk-2026-12-11-1..5.jpg | — |
+| Sáb 12/12 19h | Reels com tela (case) | PROVA | Por dentro do painel do Sabor da Casa | tresk-2026-12-12-reels.mp4 (+capa) | Children – Robert Miles (137 BPM) |
+- Stories: stories/tresk-story-2026-12-07-1..3, 12-08-1..2, 12-09-1..3, 12-10-1..3, 12-11-1..3, 12-12-1..2 (16).
