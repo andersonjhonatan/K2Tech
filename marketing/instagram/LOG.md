@@ -151,7 +151,7 @@
 - O Reels KFOOD de sáb 05/12 (tresk-2026-12-05-reels.mp4) ainda não aparece no Windsor (media id a registrar).
 - Leitura: Reels com telas/comercial de produto e carrossel FAQ seguem puxando o alcance; imagem única continua a pior. Semana de 07/12: 2 Reels com telas reais + 1 POV, carrossel FAQ de volta na sexta, imagem única só no post-it de humor (quarta).
 
-## Semana 07 a 12/12 — SÓ KFOOD (regra de 04/12) — enviada ao Anderson em 06/12, AGUARDANDO APROVAÇÃO
+## Semana 07 a 12/12 — SÓ KFOOD (regra de 04/12) — APROVADA pelo Anderson em 07/12 ("Aprovado")
 Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-12-07/
 | Dia | Formato | Pilar | Tema | Arquivos | Música |
 |---|---|---|---|---|---|

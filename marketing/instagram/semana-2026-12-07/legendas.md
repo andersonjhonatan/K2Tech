@@ -1,4 +1,4 @@
-# Semana 07 a 12/12 — FOCO TOTAL NO KFOOD (regra do Anderson de 04/12) — AGUARDANDO APROVAÇÃO
+# Semana 07 a 12/12 — FOCO TOTAL NO KFOOD (regra do Anderson de 04/12) — APROVADO pelo Anderson em 07/12
 
 Base de URLs: https://www.tresktecnologia.com.br/instagram/
 
@@ -119,7 +119,7 @@ KFOOD: cardápio, pedidos e encomendas num lugar só. Quer o seu? Chama no direc
 ```
 
 ## Stories (stories/tresk-story-2026-12-DD-N.jpg)
-Link das figurinhas: tresktecnologia.com.br/links, texto "Quero o KFOOD" (ou o link que o Anderson preferir).
+Link das figurinhas (o Anderson aprovou sem escolher; padrão adotado): https://wa.me/5587991104152?text=Quero%20conhecer%20o%20KFOOD · texto "Quero o KFOOD".
 | Dia/hora | Arquivo | Quem publica | Figurinha / texto | Destaque |
 |---|---|---|---|---|
 | Seg 10:00 | 12-07-1 | Anderson | Enquete: "Já aceito 🎄" / "Ainda não 🙈" (no meio) | — |
