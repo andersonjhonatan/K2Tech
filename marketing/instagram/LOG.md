@@ -162,3 +162,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 | Sex 11/12 12h | Carrossel 5 FAQ (creme + telas) | CONVITE | "Como funciona esse tal de KFOOD?" | tresk-2026-12-11-1..5.jpg | — |
 | Sáb 12/12 19h | Reels com tela (case) | PROVA | Por dentro do painel do Sabor da Casa | tresk-2026-12-12-reels.mp4 (+capa) | Children – Robert Miles (137 BPM) |
 - Stories: stories/tresk-story-2026-12-07-1..3, 12-08-1..2, 12-09-1..3, 12-10-1..3, 12-11-1..3, 12-12-1..2 (16).
+- 2026-12-07 08:00: story Bom dia (respeito) (bom-dia/tresk-bomdia-2026-12-07.jpg) publicado via Windsor, media id 18184884274429489 (1ª tentativa falhou com "mídia não encontrada"; 2ª ok).
