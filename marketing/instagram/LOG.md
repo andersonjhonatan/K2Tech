@@ -167,3 +167,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-07 12:00: carrossel 6 KFOOD (EDUCA, claro) "4 combinados antes de aceitar encomenda de Natal" (tresk-2026-12-07-1..6.jpg) publicado via Windsor com alt text, media id 18123133333956497.
 - 2026-12-07 12:30: story aviso do carrossel KFOOD (stories/tresk-story-2026-12-07-3.jpg) publicado via Windsor, media id 18122613520800022. Salvar no destaque Dicas.
 - 2026-12-08 08:00: story Bom dia (deus) (bom-dia/tresk-bomdia-2026-12-08.jpg) publicado via Windsor, media id 18426824122154669.
+- 2026-12-08 10:00: story KFOOD "pedido escrito" (stories/tresk-story-2026-12-08-1.jpg) publicado via Windsor, media id 18117826418273561. Salvar no destaque Serviços.
