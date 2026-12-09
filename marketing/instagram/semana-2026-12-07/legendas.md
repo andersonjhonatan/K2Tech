@@ -63,7 +63,22 @@ Encomenda sem data marcada? → KFOOD. O cliente escolhe o dia da encomenda pelo
 ```
 Alt text: Post-it amarelo com a mensagem "Oi, sumida! Dá pra fazer um pavê pra ceia?", recebida dia 24/12 às 22h47, e o texto: encomenda de Natal tem que ter data marcada, no KFOOD tem.
 
-## Qui 10/12 · 19:00 · Anderson publica no app (Reels)
+## Qui 10/12 · 19:00 · Anderson publica no app (Reels) — TROCADO em 08/12 pelo Reels Maria e Zé (o POV abaixo fica para outra semana)
+Vídeo: tresk-kfood-maria-ze.mp4 (1min25, narrado, com abertura) · capa: tresk-kfood-maria-ze-capa.jpg · sem música (já tem vozes)
+```
+Maria pediu um X-Burguer duplo sem mandar nenhum áudio. 🍔😄
+
+O Zé, da Brasa Lanches, recebeu o pedido no painel, a comanda saiu impressa e o estoque baixou sozinho.
+
+Isso é o KFOOD: o cardápio do seu negócio num link, com pedido, entrega, comanda e estoque num lugar só.
+
+👉 Teste agora no celular: kfood.tresktecnologia.com.br/r/demo
+Planos a partir de R$ 49,90/mês, sem comissão por pedido e com 15 dias grátis.
+
+#tresktecnologia #ibimirim #sertaodepernambuco #cardapiodigital #delivery
+```
+
+### (adiado) POV de quinta
 Vídeo: tresk-2026-12-10-reels.mp4 · capa: tresk-2026-12-10-reels-capa.jpg
 🎵 Popcorn – Hot Butter (instrumental, ~132 BPM): o riff principal do começo. Abertura 10 batidas (4,55 s), cortes a cada 8 batidas.
 ```
@@ -90,11 +105,11 @@ As 4 perguntas que mais chegam no direct:
 📲 Precisa baixar aplicativo? Não. É só o link do seu cardápio.
 📅 Serve pra encomenda com data? Serve. O cliente escolhe o dia e você aceita ou recusa.
 📦 E o estoque? Baixa sozinho, pela receita. E o relatório mostra quanto entrou.
-💰 Quanto custa? Depende do seu negócio. A gente passa o valor sem compromisso.
+💰 Quanto custa? Planos a partir de R$ 49,90/mês (Essencial) e R$ 89,90/mês (Profissional), sem comissão por pedido e com 15 dias grátis.
 
 Todas as telas são reais, do Sabor da Casa, aqui de Ibimirim.
 
-Quer o seu cardápio no KFOOD? Chama no direct 💬
+Teste agora no celular 👉 kfood.tresktecnologia.com.br/r/demo
 
 #tresktecnologia #ibimirim #sertaodepernambuco #cardapiodigital #delivery
 ```
