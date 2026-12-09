@@ -170,3 +170,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-08 10:00: story KFOOD "pedido escrito" (stories/tresk-story-2026-12-08-1.jpg) publicado via Windsor, media id 18117826418273561. Salvar no destaque Serviços.
 - 2026-12-08 17:00: story aviso do Reels KFOOD das 19h (stories/tresk-story-2026-12-08-2.jpg) publicado via Windsor (1ª tentativa deu erro do Instagram "mídia não encontrada"; 2ª ok), media id 18038179361891694.
 - 2026-12-08 18:45: Reels KFOOD "Encomenda de Natal pelo link" (tresk-2026-12-08-reels.mp4, 🎵 Sleigh Ride – Leroy Anderson) enviado ao Anderson para publicar às 19h. Media id a registrar quando aparecer no Windsor.
+- 2026-12-08 19h: Reels KFOOD "Encomenda de Natal pelo link" publicado pelo Anderson no app, media id 18127544587934863, https://www.instagram.com/reel/DgtXD6KMu1B/
