@@ -176,3 +176,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-09 08:00: story Bom dia (motivacao) (bom-dia/tresk-bomdia-2026-12-09.jpg) publicado via Windsor, media id 18082939478416681.
 - 2026-12-09 10:00: stories com figurinha (tresk-story-2026-12-09-1 caixinha "Conta aqui 👇" e -2 link WhatsApp "Quero o KFOOD") enviados ao Anderson para publicar no app.
 - 2026-12-09 12:00: imagem post-it KFOOD (LEVE) "Dá pra fazer um pavê pra ceia?" (tresk-2026-12-09.jpg) publicada via Windsor com alt text, media id 18138452872859409.
+- 2026-12-09 12:30: story aviso do post-it (stories/tresk-story-2026-12-09-3.jpg) publicado via Windsor, media id 18106793135397661.
