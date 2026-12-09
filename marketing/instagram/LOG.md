@@ -175,3 +175,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-08: Reels de qui 10/12 TROCADO pelo Reels narrado "Maria e Zé" (KFOOD, Brasa Lanches; feito no Creative Claw em 07/12; abertura da Tresk adicionada) → public/instagram/tresk-kfood-maria-ze.mp4 (+ -capa.jpg). Story de aviso 12-10-3 refeito. O POV "você vende comida em dezembro" (tresk-2026-12-10-reels.mp4, Popcorn) fica para outra semana.
 - 2026-12-09 08:00: story Bom dia (motivacao) (bom-dia/tresk-bomdia-2026-12-09.jpg) publicado via Windsor, media id 18082939478416681.
 - 2026-12-09 10:00: stories com figurinha (tresk-story-2026-12-09-1 caixinha "Conta aqui 👇" e -2 link WhatsApp "Quero o KFOOD") enviados ao Anderson para publicar no app.
+- 2026-12-09 12:00: imagem post-it KFOOD (LEVE) "Dá pra fazer um pavê pra ceia?" (tresk-2026-12-09.jpg) publicada via Windsor com alt text, media id 18138452872859409.
