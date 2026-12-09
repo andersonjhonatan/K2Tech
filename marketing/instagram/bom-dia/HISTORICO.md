@@ -14,3 +14,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-06 | carinho | Mande hoje uma mensagem pra quem sempre pergunta se você chegou bem. Cuidado também se devolve. | 18132488993511084 |
 | 2026-12-07 | respeito | Trate cada pessoa como gostaria que tratassem sua mãe: com paciência, olho no olho e palavra cumprida. | 18184884274429489 |
 | 2026-12-08 | deus | Novas são cada manhã; grande é a tua fidelidade. (LAMENTAÇÕES 3:23) | 18426824122154669 |
+| 2026-12-09 | motivacao | No Sertão a gente aprende: a chuva demora, mas quem prepara a terra colhe. Siga firme no seu negócio. | 18082939478416681 |
