@@ -1,70 +1,70 @@
 [
  {
-  "start": 0.15,
-  "end": 3.84,
+  "start": 0.05,
+  "end": 5.07,
   "slot": 5.0,
   "ls": 0.97,
   "text": "Você ainda anota pedido no WhatsApp? Então você perde dinheiro todo dia."
  },
  {
-  "start": 5.1,
-  "end": 6.64,
+  "start": 5.15,
+  "end": 7.01,
   "slot": 7.9,
   "ls": 0.97,
   "text": "Mensagem atrás de mensagem."
  },
  {
-  "start": 8.0,
-  "end": 11.9,
+  "start": 7.6,
+  "end": 12.26,
   "slot": 15.0,
   "ls": 0.97,
   "text": "Quanto é? Pedido perdido, pedido errado, cliente esperando resposta."
  },
  {
   "start": 15.2,
-  "end": 17.33,
+  "end": 17.94,
   "slot": 19.4,
   "ls": 0.97,
   "text": "Com o KFOOD, seu cardápio vira um link só."
  },
  {
-  "start": 20.2,
-  "end": 24.85,
+  "start": 18.4,
+  "end": 24.56,
   "slot": 30.0,
   "ls": 0.97,
   "text": "O cliente vê o cardápio, monta o pedido e escolhe como vai pagar, sem mandar uma mensagem."
  },
  {
   "start": 30.2,
-  "end": 32.72,
+  "end": 33.24,
   "slot": 34.8,
   "ls": 0.97,
   "text": "E pra você, o pedido chega organizado no painel:"
  },
  {
-  "start": 35.6,
-  "end": 37.34,
+  "start": 33.7,
+  "end": 35.92,
   "slot": 40.4,
   "ls": 0.97,
   "text": "o que é, pra quem é, quanto é."
  },
  {
   "start": 41.2,
-  "end": 42.41,
+  "end": 43.0,
   "slot": 45.0,
   "ls": 0.97,
   "text": "Sem bagunça, sem erro."
  },
  {
-  "start": 45.2,
-  "end": 53.52,
+  "start": 45.3,
+  "end": 54.2,
   "slot": 55.0,
   "ls": 0.97,
   "text": "São quinze dias grátis pra testar, sem comissão por pedido. Essencial, quarenta e nove e noventa por mês. Profissional, oitenta e nove e noventa."
  },
  {
-  "start": 55.2,
-  "end": 58.93,
+  "start": 55.15,
+  "end": 59.86,
   "slot": 59.8,
   "ls": 0.97,
   "text": "Comida boa merece pedido sem bagunça. Teste grátis no link da bio."
