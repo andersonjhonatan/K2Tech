@@ -1,0 +1,96 @@
+{
+ "dur": 42.45,
+ "cost": 4.501,
+ "items": [
+  {
+   "scene": 0,
+   "text": "Quer um sistema pro seu negócio, mas não sabe por onde começar?",
+   "start": 0.0,
+   "end": 3.39
+  },
+  {
+   "scene": 0,
+   "text": "Aqui na Três K funciona assim.",
+   "start": 3.78,
+   "end": 5.5
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro, a gente conversa.",
+   "start": 5.77,
+   "end": 7.31
+  },
+  {
+   "scene": 1,
+   "text": "Você conta como é o seu dia a dia, o que dá trabalho e o que quer melhorar.",
+   "start": 7.62,
+   "end": 11.74
+  },
+  {
+   "scene": 2,
+   "text": "Depois, você recebe uma proposta clara:",
+   "start": 11.99,
+   "end": 14.44
+  },
+  {
+   "scene": 2,
+   "text": "o que vai ser feito, o valor e o prazo, tudo por escrito.",
+   "start": 14.73,
+   "end": 18.33
+  },
+  {
+   "scene": 2,
+   "text": "E o orçamento é sem compromisso.",
+   "start": 18.62,
+   "end": 20.66
+  },
+  {
+   "scene": 3,
+   "text": "Aprovou?",
+   "start": 20.91,
+   "end": 21.43
+  },
+  {
+   "scene": 3,
+   "text": "A gente desenvolve, e você acompanha o andamento.",
+   "start": 21.73,
+   "end": 24.49
+  },
+  {
+   "scene": 4,
+   "text": "Na entrega, o sistema já chega funcionando, e a gente mostra como usar.",
+   "start": 24.73,
+   "end": 28.88
+  },
+  {
+   "scene": 4,
+   "text": "Você não precisa entender de tecnologia.",
+   "start": 29.13,
+   "end": 31.18
+  },
+  {
+   "scene": 5,
+   "text": "E se o seu negócio não é em Ibimirim, sem problema:",
+   "start": 31.49,
+   "end": 34.66
+  },
+  {
+   "scene": 5,
+   "text": "o atendimento pode ser todo online.",
+   "start": 34.91,
+   "end": 37.02
+  },
+  {
+   "scene": 6,
+   "text": "Três K Tecnologia.",
+   "start": 38.04,
+   "end": 39.51
+  },
+  {
+   "scene": 6,
+   "text": "Chama no direct e peça o seu orçamento.",
+   "start": 39.86,
+   "end": 42.23
+  }
+ ]
+}
