@@ -44,6 +44,8 @@ Com um sistema feito pro seu tipo de negócio, tudo fica num lugar só: vendas, 
 
 Aqui em Ibimirim, a Divina Baby já tem loja virtual, caixa e crediário num sistema da Três K. A cliente vê as parcelas no celular, e o caderno ficou pra trás.
 
+E o Sabor da Casa recebe os pedidos pelo link: o cliente escolhe o prato no celular, e o pedido chega escrito, sem áudio e sem confusão.
+
 O resultado é menos tempo anotando, menos erro, e mais tempo pra atender bem e vender mais.
 
 O seu negócio pode ser o próximo. Três K Tecnologia. Chama no direct.
