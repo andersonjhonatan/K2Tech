@@ -42,9 +42,11 @@ Cada informação espalhada é uma venda que escapa, um cliente que espera, e di
 
 Com um sistema feito pro seu tipo de negócio, tudo fica num lugar só: vendas, clientes, pedidos e estoque.
 
-Aqui em Ibimirim, a Divina Baby já tem loja virtual, caixa e crediário num sistema da Três K. A cliente vê as parcelas no celular, e o caderno ficou pra trás.
+Aqui em Ibimirim, duas empresas já usam a Três K Tecnologia.
 
-E o Sabor da Casa recebe os pedidos pelo link: o cliente escolhe o prato no celular, e o pedido chega escrito, sem áudio e sem confusão.
+A primeira é a Divina Baby, uma loja de roupas de bebê. Ela tem loja virtual, caixa e crediário num sistema da Três K. A cliente vê as parcelas no celular, e o caderno ficou pra trás.
+
+A segunda é o Sabor da Casa, que vende comida caseira. Ele também usa um sistema da Três K: o cliente escolhe o prato pelo link, e o pedido chega escrito no painel, sem áudio e sem confusão.
 
 O resultado é menos tempo anotando, menos erro, e mais tempo pra atender bem e vender mais.
 
