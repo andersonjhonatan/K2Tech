@@ -183,3 +183,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-10: Reels KFOOD 60 s refeito com a voz da ElevenLabs gerada pelo Anderson (Fernando Will – Narration/Storytelling, voz-elevenlabs.mp3), falas encaixadas nas cenas pelas pausas (alinhar.py), legendas resincronizadas, trilha baixada (-14 LUFS).
 - 2026-12-10 17:00: story aviso do Reels Maria e Zé (stories/tresk-story-2026-12-10-3.jpg) publicado via Windsor, media id 18096243122291486.
 - 2026-12-10 18:45: Reels KFOOD "Maria e Zé" (tresk-kfood-maria-ze.mp4, narrado, sem música) enviado ao Anderson para publicar às 19h. Media id a registrar.
+- 2026-12-11 08:00: story Bom dia (respeito) publicado via Windsor, media id 18126388730058271.

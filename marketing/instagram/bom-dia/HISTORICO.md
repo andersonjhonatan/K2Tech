@@ -16,3 +16,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-08 | deus | Novas são cada manhã; grande é a tua fidelidade. (LAMENTAÇÕES 3:23) | 18426824122154669 |
 | 2026-12-09 | motivacao | No Sertão a gente aprende: a chuva demora, mas quem prepara a terra colhe. Siga firme no seu negócio. | 18082939478416681 |
 | 2026-12-10 | carinho | Agradeça hoje quem cuida de você sem fazer barulho: quem guarda seu prato e deixa a luz da varanda acesa. | 17924590368525797 |
+| 2026-12-11 | respeito | Cada pessoa carrega uma história que a gente não vê. Que hoje o respeito chegue antes do julgamento. | 18126388730058271 |
