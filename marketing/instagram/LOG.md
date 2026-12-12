@@ -189,3 +189,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-11 12:00: carrossel FAQ KFOOD (CONVITE, 5 slides, com preços e link do demo) publicado via Windsor com alt text, media id 18111664871212934.
 - 2026-12-11 12:30: story aviso do FAQ KFOOD (stories/tresk-story-2026-12-11-3.jpg) publicado via Windsor, media id 18137019520767431.
 - 2026-12-12 08:00: story Bom dia (deus, Salmos 30:5) publicado via Windsor, media id 18039810059666024.
+- 2026-12-12 11:00: story checklist de sábado KFOOD (stories/tresk-story-2026-12-12-1.jpg) publicado via Windsor, media id 17946013281388587.
