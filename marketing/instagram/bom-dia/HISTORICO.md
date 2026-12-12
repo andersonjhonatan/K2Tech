@@ -17,3 +17,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-09 | motivacao | No Sertão a gente aprende: a chuva demora, mas quem prepara a terra colhe. Siga firme no seu negócio. | 18082939478416681 |
 | 2026-12-10 | carinho | Agradeça hoje quem cuida de você sem fazer barulho: quem guarda seu prato e deixa a luz da varanda acesa. | 17924590368525797 |
 | 2026-12-11 | respeito | Cada pessoa carrega uma história que a gente não vê. Que hoje o respeito chegue antes do julgamento. | 18126388730058271 |
+| 2026-12-12 | deus | O choro pode durar uma noite, mas a alegria vem pela manhã. (SALMOS 30:5) | 18039810059666024 |
