@@ -18,3 +18,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-10 | carinho | Agradeça hoje quem cuida de você sem fazer barulho: quem guarda seu prato e deixa a luz da varanda acesa. | 17924590368525797 |
 | 2026-12-11 | respeito | Cada pessoa carrega uma história que a gente não vê. Que hoje o respeito chegue antes do julgamento. | 18126388730058271 |
 | 2026-12-12 | deus | O choro pode durar uma noite, mas a alegria vem pela manhã. (SALMOS 30:5) | 18039810059666024 |
+| 2026-12-13 | motivacao | Domingo de descanso, segunda de coragem. Quem começou pequeno sabe: passo curto também chega longe. | 18105415826382668 |

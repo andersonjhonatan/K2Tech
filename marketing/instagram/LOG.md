@@ -192,3 +192,4 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-12 11:00: story checklist de sábado KFOOD (stories/tresk-story-2026-12-12-1.jpg) publicado via Windsor, media id 17946013281388587.
 - 2026-12-12 17:00: story aviso do Reels case Sabor da Casa (stories/tresk-story-2026-12-12-2.jpg) publicado via Windsor, media id 18147436204718266. Salvar no destaque Cases.
 - 2026-12-12 18:45: Reels KFOOD case Sabor da Casa (tresk-2026-12-12-reels.mp4, 🎵 Children – Robert Miles) enviado ao Anderson para publicar às 19h. Media id a registrar.
+- 2026-12-13 08:00: story Bom dia (motivacao) publicado via Windsor, media id 18105415826382668.
