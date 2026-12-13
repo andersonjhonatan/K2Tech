@@ -58,6 +58,9 @@
 - Sleigh Ride – Leroy Anderson (planejada 2026-12-08)
 - Popcorn – Hot Butter (planejada 2026-12-10)
 - Children – Robert Miles (planejada 2026-12-12)
+- Epic – Sandro Silva & Quintino (planejada 2026-12-17)
+- Wizards in Winter – Trans-Siberian Orchestra (planejada 2026-12-19)
+- Greyhound – Swedish House Mafia: o Reels de 01/12 não foi publicado; replanejada para 2026-12-15
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -193,3 +196,21 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - 2026-12-12 17:00: story aviso do Reels case Sabor da Casa (stories/tresk-story-2026-12-12-2.jpg) publicado via Windsor, media id 18147436204718266. Salvar no destaque Cases.
 - 2026-12-12 18:45: Reels KFOOD case Sabor da Casa (tresk-2026-12-12-reels.mp4, 🎵 Children – Robert Miles) enviado ao Anderson para publicar às 19h. Media id a registrar.
 - 2026-12-13 08:00: story Bom dia (motivacao) publicado via Windsor, media id 18105415826382668.
+
+## 13/12 — Revisão semanal (Windsor, posts de 06 a 13/12)
+- O perfil foi reorganizado em 13/12 (feito fora desta rotina, pelo Anderson): saíram do feed os carrosséis e imagens antigos (BF 23/11, FAQ 27/11, KFOOD 04/12, 07/12, 09/12, 11/12 etc.) e entraram 15 posts novos numa grade por produto: 3 institucionais TresK (media ids 18136243807666929, 17925831966463785, 18102380894408070), 3 KORT (18004341096041624, 17915367423303338 Reels, 18119018392847084), 3 KFOOD (18135122984610760, 18118928630612719 Reels, 18124300325052484), 3 KFit (17921085528546726, 18155206240559649 Reels, 18382592641213087) e 3 KLOJA (18149695141579346, 18120688571112706 Reels, 17960387733272766). Alcance em poucas horas: 3 a 29 (o Reels KLOJA foi o melhor: 29 / 1 compart.).
+- Os Reels "Maria e Zé" (10/12) e case Sabor da Casa (12/12) não aparecem no Windsor (não publicados ou removidos).
+- Alcance acumulado dos Reels que continuam no perfil: 3 sinais (21/11) 642 · caixa (24/11) 175 / 2 compart. · KFit comercial (01/12) 137 / 2 compart. · KFOOD comercial (25/11) 119 / 1 salv. / 2 compart. · Encomenda de Natal KFOOD (08/12) 61 / 1 compart. · POV KFit narrado (04/12) 56.
+- Leitura: Reels de dica/lista ("3 sinais", "caixa em 3 passos") seguem campeões; Reels de produto com telas vêm em seguida; imagem única é a pior. Semana de 14/12: 3 Reels (KORT com telas, KFit em lista de humor, KFOOD demo), 2 carrosséis e só 1 imagem única (humor).
+
+## Semana 14 a 19/12 — volta dos dias fixos — AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/
+| Dia | Formato | Pilar | Produto | Tema | Arquivos | Música |
+|---|---|---|---|---|---|---|
+| Seg 14/12 12h | Carrossel 6 (claro) | EDUCA | KLOJA | 3 frases que fazem a loja perder venda no WhatsApp (reaproveitado de 30/11) | tresk-2026-12-14-1..6.jpg | — |
+| Ter 15/12 19h | Reels com tela | PROVA | KORT | Cliente marca sozinho (reaproveitado de 01/12) | tresk-2026-12-15-reels.mp4 (+capa) | Greyhound – Swedish House Mafia (128 BPM) |
+| Qua 16/12 12h | Imagem única (creme/marrom) | LEVE | KFOOD | Expectativa x realidade de quem vende comida em dezembro | tresk-2026-12-16.jpg | — |
+| Qui 17/12 19h | Reels de texto | LEVE | KFit | Os 4 alunos que todo personal tem → KFit em breve | tresk-2026-12-17-reels.mp4 (+capa) | Epic – Sandro Silva & Quintino (128 BPM) |
+| Sex 18/12 12h | Carrossel 5 (KLOJA preto/dourado) | PROVA | KLOJA | Case Divina Baby: crediário saiu do caderno (reaproveitado de 04/12) | tresk-2026-12-18-1..5.jpg | — |
+| Sáb 19/12 19h | Reels com tela, demo | CONVITE | KFOOD | Testa o KFOOD agora: do link ao painel + preços | tresk-2026-12-19-reels.mp4 (+capa) | Wizards in Winter – Trans-Siberian Orchestra (148 BPM) |
+- Stories: stories/tresk-story-2026-12-14-1..3, 12-15-1..3, 12-16-1..3, 12-17-1..3, 12-18-1..3, 12-19-1..2 (17; os de seg, ter e sex reaproveitados de 30/11, 01/12 e 04/12).
