@@ -58,9 +58,7 @@
 - Sleigh Ride – Leroy Anderson (planejada 2026-12-08)
 - Popcorn – Hot Butter (planejada 2026-12-10)
 - Children – Robert Miles (planejada 2026-12-12)
-- Epic – Sandro Silva & Quintino (planejada 2026-12-17)
-- Wizards in Winter – Trans-Siberian Orchestra (planejada 2026-12-19)
-- Greyhound – Swedish House Mafia: o Reels de 01/12 não foi publicado; replanejada para 2026-12-15
+- Popcorn – Hot Butter (replanejada para 2026-12-17; o Reels de 10/12 não foi ao ar)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -203,14 +201,19 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - Alcance acumulado dos Reels que continuam no perfil: 3 sinais (21/11) 642 · caixa (24/11) 175 / 2 compart. · KFit comercial (01/12) 137 / 2 compart. · KFOOD comercial (25/11) 119 / 1 salv. / 2 compart. · Encomenda de Natal KFOOD (08/12) 61 / 1 compart. · POV KFit narrado (04/12) 56.
 - Leitura: Reels de dica/lista ("3 sinais", "caixa em 3 passos") seguem campeões; Reels de produto com telas vêm em seguida; imagem única é a pior. Semana de 14/12: 3 Reels (KORT com telas, KFit em lista de humor, KFOOD demo), 2 carrosséis e só 1 imagem única (humor).
 
-## Semana 14 a 19/12 — volta dos dias fixos — AGUARDANDO APROVAÇÃO
-Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/
-| Dia | Formato | Pilar | Produto | Tema | Arquivos | Música |
-|---|---|---|---|---|---|---|
-| Seg 14/12 12h | Carrossel 6 (claro) | EDUCA | KLOJA | 3 frases que fazem a loja perder venda no WhatsApp (reaproveitado de 30/11) | tresk-2026-12-14-1..6.jpg | — |
-| Ter 15/12 19h | Reels com tela | PROVA | KORT | Cliente marca sozinho (reaproveitado de 01/12) | tresk-2026-12-15-reels.mp4 (+capa) | Greyhound – Swedish House Mafia (128 BPM) |
-| Qua 16/12 12h | Imagem única (creme/marrom) | LEVE | KFOOD | Expectativa x realidade de quem vende comida em dezembro | tresk-2026-12-16.jpg | — |
-| Qui 17/12 19h | Reels de texto | LEVE | KFit | Os 4 alunos que todo personal tem → KFit em breve | tresk-2026-12-17-reels.mp4 (+capa) | Epic – Sandro Silva & Quintino (128 BPM) |
-| Sex 18/12 12h | Carrossel 5 (KLOJA preto/dourado) | PROVA | KLOJA | Case Divina Baby: crediário saiu do caderno (reaproveitado de 04/12) | tresk-2026-12-18-1..5.jpg | — |
-| Sáb 19/12 19h | Reels com tela, demo | CONVITE | KFOOD | Testa o KFOOD agora: do link ao painel + preços | tresk-2026-12-19-reels.mp4 (+capa) | Wizards in Winter – Trans-Siberian Orchestra (148 BPM) |
-- Stories: stories/tresk-story-2026-12-14-1..3, 12-15-1..3, 12-16-1..3, 12-17-1..3, 12-18-1..3, 12-19-1..2 (17; os de seg, ter e sex reaproveitados de 30/11, 01/12 e 04/12).
+## Regra do Anderson (14/12) — seguir o perfil NOVO (versão D)
+- [14/12] "O Instagram foi refeito todo, eu e você; as atualizações têm que ir de acordo com o que foi refeito." Fonte da verdade: artefato Design "Novo perfil Instagram TresK" (https://claude.ai/artifact/UmtLxXyqN2nRm8NZPRSgQ7): versão D (preto, brilho azul, faixas diagonais na cor do produto; KORT/KLOJA dourado, KFOOD azul, KFit branco), logo TresK só o símbolo com TECH, cada linha da grade = 1 semana de 1 produto (seg dica, qua Reels, sex capa), ter/qui/sáb Reels fora da grade, capas de Reels minimalistas (celular no centro + frase), logo de cada produto nas artes, feed 3:4 (1080x1440).
+- O plano de 26/11 (dia fixo por produto) fica substituído pela semana por produto. Continua: um produto por post/story, enquete sempre com story-resposta do produto, aprovação antes de publicar.
+- A primeira versão da semana 14–19/12 (visual antigo) foi descartada; arquivos removidos de public/instagram.
+
+## Semana 14 a 19/12 — linha do KORT (S5 adiantada, porque a linha do KLOJA já subiu em 13/12) — AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/d/
+| Dia | Onde | Produto | Post | Arquivos | Música |
+|---|---|---|---|---|---|
+| Seg 14/12 12h | Grade | KORT | Dica "Lembrete na véspera e a falta cai." | tresk-2026-12-14.jpg | — |
+| Ter 15/12 19h | Fora da grade | TresK | Institucional 1 | tresk-institucional-1.mp4 | voz própria |
+| Qua 16/12 19h | Grade | KORT | Reels KORT premium | tresk-reel-kort-premium.mp4 + tresk-2026-12-16-reels-capa.jpg | narração própria |
+| Qui 17/12 19h | Fora da grade | KFOOD | POV você vende comida em dezembro | tresk-2026-12-10-reels.mp4 | Popcorn – Hot Butter |
+| Sex 18/12 12h | Grade | KORT | Capa "Cartão fidelidade sem papel." | tresk-2026-12-18.jpg | — |
+| Sáb 19/12 19h | Fora da grade | KLOJA | Rita x Joana no WhatsApp | tresk-kloja-whatsapp-voz.mp4 | vozes próprias |
+- Stories: stories/tresk-story-2026-12-14-1..3, 15-1..2, 16-1..3, 17-1..2, 18-1..3, 19-1..2 (15, visual D).

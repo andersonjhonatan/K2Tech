@@ -1,0 +1,153 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;color:#F5F5F7;font-family:Inter,sans-serif;margin-bottom:40px;--rgb:200,169,106;--ac:#C8A96A}
+.s.food{--rgb:37,99,235;--ac:#3B82F6}
+.s.inst{--rgb:37,99,235;--ac:#3B82F6}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,rgba(37,99,235,.42) 0%,rgba(37,99,235,0) 50%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)}
+.st1,.st2{position:absolute;top:-300px;height:2900px;transform:rotate(32deg)}
+.st1{right:-330px;width:138px;background:linear-gradient(180deg,rgba(var(--rgb),0) 0%,rgba(var(--rgb),.8) 50%,rgba(var(--rgb),0) 100%);opacity:.55}
+.st2{right:-200px;width:30px;background:linear-gradient(180deg,rgba(var(--rgb),0) 0%,rgba(var(--rgb),.9) 50%,rgba(var(--rgb),0) 100%)}
+.in{position:absolute;inset:0;padding:250px 90px 0}
+.top{display:flex;align-items:center;gap:26px}
+.tk{width:84px;height:77px}
+.chip{display:inline-flex;align-items:center;gap:12px;font-family:Poppins;font-weight:800;letter-spacing:2px;font-size:34px;color:var(--ac);padding:14px 28px;border-radius:60px;border:3px solid rgba(var(--rgb),.6);background:rgba(var(--rgb),.12)}
+.chip svg{width:36px;height:36px;stroke:var(--ac)}
+.chip img{height:44px}
+.tag{margin-top:60px;font-size:30px;letter-spacing:.2em;font-weight:700;color:var(--ac)}
+h1{font-family:Poppins;font-weight:700;font-size:92px;line-height:1.06;letter-spacing:-2px;margin-top:24px}
+h1 span{color:var(--ac)}
+.lead{margin-top:30px;font-size:42px;line-height:1.4;color:#C9CAD1}
+.ph{margin:56px auto 0;width:470px;height:930px;border-radius:72px;background:#111;padding:14px;box-shadow:0 0 140px rgba(37,99,235,.5),0 0 0 3px rgba(255,255,255,.08)}
+.ph .scr{width:100%;height:100%;border-radius:60px;overflow:hidden}
+.ph img{width:100%;display:block}
+.ph.sm{width:420px;height:780px}
+.thumb{margin:60px auto 0;width:560px;border-radius:30px;overflow:hidden;box-shadow:0 0 120px rgba(37,99,235,.45),0 0 0 3px rgba(255,255,255,.1);transform:rotate(-3deg)}
+.thumb img{width:100%;display:block}
+.thumb.v{width:470px}
+.new{display:inline-block;margin-top:60px;background:var(--ac);color:#0B0B0C;border-radius:60px;padding:14px 32px;font-size:30px;font-weight:800;letter-spacing:.14em}
+.foot{position:absolute;left:90px;right:90px;bottom:200px;display:flex;justify-content:space-between;font-size:30px;color:#9A9BA3}
+.slot{height:380px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tk" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol>
+<symbol id="sc" viewBox="0 0 24 24"><g fill="none" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></g></symbol>
+</defs></svg>
+
+<!-- 14-1 seg 12:30 eu · aviso da dica -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="new">POST NOVO NO FEED</div>
+<h1>Cliente que <span>falta</span><br>sem avisar?</h1>
+<div class="thumb"><img src="post-seg.jpg"></div>
+</div><div class="foot"><span>Salve a dica 📌</span><span>@tresktecnologia</span></div></div>
+
+<!-- 14-2 seg 18:00 Anderson · enquete -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="tag">ENQUETE · PRA QUEM TEM BARBEARIA</div>
+<h1>Cliente já<br>marcou e <span>não<br>apareceu?</span></h1>
+</div><div class="foot"><span>Ibimirim · PE</span><span>@tresktecnologia</span></div></div>
+
+<!-- 14-3 seg 18:05 Anderson · resposta com link -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<h1 style="font-size:80px;margin-top:60px">No KORT, o lembrete<br>vai <span>sozinho.</span></h1>
+<div class="lead">O cliente recebe o aviso um dia antes, no WhatsApp.</div>
+<div class="ph sm"><div class="scr"><img src="agenda-dia.png"></div></div>
+</div></div>
+
+<!-- 15-1 ter 11:00 eu · página da barbearia -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<h1 style="font-size:84px;margin-top:60px">Sua barbearia<br><span>num link.</span></h1>
+<div class="lead">O cliente abre, escolhe e marca. Sem te chamar no WhatsApp.</div>
+<div class="ph"><div class="scr"><img src="publica.png"></div></div>
+</div></div>
+
+<!-- 15-2 ter 17:00 eu · aviso do institucional -->
+<div class="s inst"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg></div>
+<div class="tag">HOJE · 19H · VÍDEO NOVO</div>
+<h1>Quem é a<br><span>TresK?</span></h1>
+<div class="lead">Tecnologia feita no Sertão, pro seu negócio crescer.</div>
+<div class="thumb v"><img src="capa-inst.jpg"></div>
+</div><div class="foot"><span>Ibimirim · PE</span><span>@tresktecnologia</span></div></div>
+
+<!-- 16-1 qua 17:00 eu · aviso do Reels KORT -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="tag">HOJE · 19H · REELS NOVO</div>
+<h1>O cliente marca<br><span>sozinho.</span> ✂️</h1>
+<div class="thumb v"><img src="capa-reel.jpg"></div>
+</div><div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+
+<!-- 16-2 qua 19:30 Anderson · quiz -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="tag">QUIZ · VALE PRA BARBEARIA E SALÃO</div>
+<h1>No KORT, o cliente<br>precisa <span>baixar<br>aplicativo?</span></h1>
+</div><div class="foot"><span>Arrisca aí 👇</span><span>@tresktecnologia</span></div></div>
+
+<!-- 16-3 qua 19:35 Anderson · resposta com link -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="tag">RESPOSTA ✅</div>
+<h1 style="font-size:80px">Não! É só<br><span>o link.</span></h1>
+<div class="ph sm"><div class="scr"><img src="horarios.png"></div></div>
+</div></div>
+
+<!-- 17-1 qui 11:00 eu · fidelidade -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<h1 style="font-size:84px;margin-top:60px">Cartão fidelidade<br><span>sem papel.</span></h1>
+<div class="lead">O selo entra sozinho a cada corte concluído.</div>
+<div class="ph"><div class="scr"><img src="fidelidade.png"></div></div>
+</div></div>
+
+<!-- 17-2 qui 17:00 eu · aviso do Reels de Natal (KFOOD) -->
+<div class="s food"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="kfood-mark.webp">KFOOD</span></div>
+<div class="tag">HOJE · 19H · REELS NOVO</div>
+<h1>Quem vende comida<br>em dezembro<br><span>vai entender.</span> 😂</h1>
+<div class="thumb v" style="width:420px"><img src="capa-natal.jpg"></div>
+</div><div class="foot"><span>Marca a amiga 👀</span><span>@tresktecnologia</span></div></div>
+
+<!-- 18-1 sex 10:00 Anderson · caixinha -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="tag">CAIXINHA · CONTA AÍ</div>
+<h1>Qual a maior<br>dor da sua<br><span>agenda?</span></h1>
+</div><div class="foot"><span>Barbearia · salão</span><span>@tresktecnologia</span></div></div>
+
+<!-- 18-2 sex 10:05 Anderson · resposta com link -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<h1 style="font-size:76px;margin-top:60px">Agenda no papel?<br>WhatsApp lotado?<br><span>Tem KORT.</span></h1>
+<div class="ph sm"><div class="scr"><img src="painel.png"></div></div>
+</div></div>
+
+<!-- 18-3 sex 12:30 eu · aviso da capa -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<div class="new">POST NOVO NO FEED</div>
+<h1>Conheça o <span>KORT.</span></h1>
+<div class="thumb"><img src="post-sex.jpg"></div>
+</div><div class="foot"><span>kort.tresktecnologia.com.br</span><span>@tresktecnologia</span></div></div>
+
+<!-- 19-1 sab 11:00 eu · faturamento -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><svg><use href="#sc"/></svg>KORT</span></div>
+<h1 style="font-size:84px;margin-top:60px">Quanto entrou,<br><span>sem fazer conta.</span></h1>
+<div class="lead">O painel do dono soma o dia, a semana e o mês.</div>
+<div class="ph"><div class="scr"><img src="faturamento.png"></div></div>
+</div></div>
+
+<!-- 19-2 sab 17:00 eu · aviso do Reels KLOJA -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="kloja-tag.svg">KLOJA</span></div>
+<div class="tag">HOJE · 19H · REELS NOVO</div>
+<h1>"Caderno? Eu<br><span>aposentei o meu."</span> 😂</h1>
+<div class="thumb v" style="width:440px"><img src="capa-kloja.jpg"></div>
+</div><div class="foot"><span>Rita x Joana</span><span>@tresktecnologia</span></div></div>
+</body></html>
