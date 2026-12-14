@@ -208,7 +208,7 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - O plano de 26/11 (dia fixo por produto) fica substituído pela semana por produto. Continua: um produto por post/story, enquete sempre com story-resposta do produto, aprovação antes de publicar.
 - A primeira versão da semana 14–19/12 (visual antigo) foi descartada; arquivos removidos de public/instagram.
 
-## Semana 14 a 19/12 — SÓ KORT (pedido do Anderson em 14/12: "essa semana falar só sobre Kort") — AGUARDANDO APROVAÇÃO
+## Semana 14 a 19/12 — SÓ KORT (pedido do Anderson em 14/12: "essa semana falar só sobre Kort") — NÃO APROVADA
 Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/d/ · logo do KORT = ícone da apresentação comercial (artefato "Kort · Apresentação comercial")
 | Dia | Onde | Post | Arquivos | Música |
 |---|---|---|---|---|
@@ -220,3 +220,5 @@ Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-
 | Sáb 19/12 19h | Fora da grade | Reels comercial KORT | tresk-produto-kort-reels.mp4 | Sandstorm – Darude |
 - Stories: stories/tresk-story-2026-12-14-1..3, 15-1..2, 16-1..3, 17-1..2, 18-1..3, 19-1..2 (15, todos KORT, visual D).
 - Próximas semanas (plano do perfil novo): 21–26/12 KFOOD, 28/12–02/01 KFit, 04–09/01 KLOJA.
+
+- [14/12] Anderson: "Não aprovo nada no momento, até porque não quero mexer no Instagram, no perfil." Nada da semana 14–19/12 foi publicado nem agendado. Os arquivos ficam prontos no site para uso futuro.
