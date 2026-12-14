@@ -58,7 +58,9 @@
 - Sleigh Ride – Leroy Anderson (planejada 2026-12-08)
 - Popcorn – Hot Butter (planejada 2026-12-10)
 - Children – Robert Miles (planejada 2026-12-12)
-- Popcorn – Hot Butter (replanejada para 2026-12-17; o Reels de 10/12 não foi ao ar)
+- Greyhound – Swedish House Mafia (Reels de 01/12 replanejado para 2026-12-15)
+- Epic – Sandro Silva & Quintino (planejada 2026-12-17)
+- Sandstorm – Darude (Reels produto KORT, planejada 2026-12-19)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -206,14 +208,15 @@ Plano, legendas e stories: semana-2026-12-07/legendas.md · fontes: semana-2026-
 - O plano de 26/11 (dia fixo por produto) fica substituído pela semana por produto. Continua: um produto por post/story, enquete sempre com story-resposta do produto, aprovação antes de publicar.
 - A primeira versão da semana 14–19/12 (visual antigo) foi descartada; arquivos removidos de public/instagram.
 
-## Semana 14 a 19/12 — linha do KORT (S5 adiantada, porque a linha do KLOJA já subiu em 13/12) — AGUARDANDO APROVAÇÃO
-Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/d/
-| Dia | Onde | Produto | Post | Arquivos | Música |
-|---|---|---|---|---|---|
-| Seg 14/12 12h | Grade | KORT | Dica "Lembrete na véspera e a falta cai." | tresk-2026-12-14.jpg | — |
-| Ter 15/12 19h | Fora da grade | TresK | Institucional 1 | tresk-institucional-1.mp4 | voz própria |
-| Qua 16/12 19h | Grade | KORT | Reels KORT premium | tresk-reel-kort-premium.mp4 + tresk-2026-12-16-reels-capa.jpg | narração própria |
-| Qui 17/12 19h | Fora da grade | KFOOD | POV você vende comida em dezembro | tresk-2026-12-10-reels.mp4 | Popcorn – Hot Butter |
-| Sex 18/12 12h | Grade | KORT | Capa "Cartão fidelidade sem papel." | tresk-2026-12-18.jpg | — |
-| Sáb 19/12 19h | Fora da grade | KLOJA | Rita x Joana no WhatsApp | tresk-kloja-whatsapp-voz.mp4 | vozes próprias |
-- Stories: stories/tresk-story-2026-12-14-1..3, 15-1..2, 16-1..3, 17-1..2, 18-1..3, 19-1..2 (15, visual D).
+## Semana 14 a 19/12 — SÓ KORT (pedido do Anderson em 14/12: "essa semana falar só sobre Kort") — AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-14/legendas.md · fontes: semana-2026-12-14/d/ · logo do KORT = ícone da apresentação comercial (artefato "Kort · Apresentação comercial")
+| Dia | Onde | Post | Arquivos | Música |
+|---|---|---|---|---|
+| Seg 14/12 12h | Grade | Dica "Lembrete na véspera e a falta cai." | tresk-2026-12-14.jpg | — |
+| Ter 15/12 19h | Fora da grade | Reels cliente marca sozinho (telas reais) | tresk-2026-12-01-reels.mp4 | Greyhound – Swedish House Mafia |
+| Qua 16/12 19h | Grade | Reels KORT premium (narrado) | tresk-reel-kort-premium.mp4 + tresk-2026-12-16-reels-capa.jpg | narração própria |
+| Qui 17/12 19h | Fora da grade | Reels POV barbeiro em dezembro (novo, visual D) | tresk-2026-12-17-reels.mp4 | Epic – Sandro Silva & Quintino |
+| Sex 18/12 12h | Grade | Capa "Cartão fidelidade sem papel." | tresk-2026-12-18.jpg | — |
+| Sáb 19/12 19h | Fora da grade | Reels comercial KORT | tresk-produto-kort-reels.mp4 | Sandstorm – Darude |
+- Stories: stories/tresk-story-2026-12-14-1..3, 15-1..2, 16-1..3, 17-1..2, 18-1..3, 19-1..2 (15, todos KORT, visual D).
+- Próximas semanas (plano do perfil novo): 21–26/12 KFOOD, 28/12–02/01 KFit, 04–09/01 KLOJA.

@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base-dark.css"><link rel="stylesheet" href="../reel.css"><style>
+html,body,#stage{background:#000}
+#glow{background:radial-gradient(900px 900px at 80% 15%,rgba(37,99,235,.45) 0%,rgba(37,99,235,0) 60%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)}
+.st1,.st2{position:absolute;top:-400px;height:3000px;transform:rotate(32deg)}
+.st1{right:-330px;width:138px;background:linear-gradient(180deg,rgba(200,169,106,0) 0%,rgba(200,169,106,.8) 50%,rgba(200,169,106,0) 100%);opacity:.5}
+.st2{right:-200px;width:30px;background:linear-gradient(180deg,rgba(200,169,106,0) 0%,rgba(200,169,106,.9) 50%,rgba(200,169,106,0) 100%)}
+b{color:#C8A96A}
+.pov{align-self:flex-start;background:#C8A96A;color:#0B0B0C;font-family:Poppins;font-weight:800;font-size:44px;border-radius:18px;padding:10px 26px;margin-bottom:34px;transform:rotate(-2deg)}
+.msg{align-self:flex-start;max-width:880px;background:#12203f;border:2px solid rgba(59,130,246,.35);border-radius:44px 44px 44px 10px;padding:38px 46px;font-size:58px;line-height:1.22;font-weight:600}
+.msg small{display:block;font-size:28px;letter-spacing:.12em;color:#93b4ff;font-weight:700;margin-bottom:12px}
+.side{font-size:50px;color:#c9cad1;margin-top:46px;line-height:1.35}
+.phone{width:480px;height:930px;background:#111;box-shadow:0 0 160px rgba(37,99,235,.55),0 0 0 3px rgba(255,255,255,.08)}
+.chip{background:#C8A96A;color:#0B0B0C}
+.kl{display:flex;align-items:center;gap:30px;margin-bottom:46px}
+.kl svg{width:150px;height:150px}
+.kl span{font-family:Poppins;font-weight:800;font-size:120px;letter-spacing:-3px;color:#C8A96A}
+.cta{background:#1463FF}
+.cta .t{font-size:54px}
+.url{font-size:44px;font-weight:700;color:#F5F5F7;margin-top:34px}
+</style></head><body><div id="stage"><div id="glow"></div><div class="st1"></div><div class="st2"></div>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="ki" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#1463FF"/><g transform="translate(24 27) scale(0.137)"><rect x="0" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="0" y="161" width="215" height="18" fill="#fff"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#0B0D12"/></g></symbol></defs></svg>
+
+<div class="scene" id="s0" data-stagger=".7">
+ <div class="pov" data-in>POV:</div>
+ <h1 data-in>você é<br><b>barbeiro</b><br>em dezembro ✂️🎄</h1>
+</div>
+
+<div class="scene" id="s1" data-stagger=".7">
+ <div class="msg" data-in><small>CLIENTE</small>Tem horário amanhã? 🙏</div>
+ <p class="side" data-in>Recebida <b>47 vezes</b><br>antes do almoço. 🫠</p>
+</div>
+
+<div class="scene" id="s2" data-stagger=".7">
+ <div class="msg" data-in><small>CLIENTE</small>Me encaixa às 18h? É só um pezinho rapidinho 🤏</div>
+ <p class="side" data-in>Às 18h já tem<br><b>3 "só um pezinho".</b></p>
+</div>
+
+<div class="scene" id="s3" data-stagger=".7">
+ <div class="msg" data-in><small>CLIENTE</small>Eu marquei com você ou com o Carlos? 🤔</div>
+ <p class="side" data-in>Nem o Carlos sabe. 😵‍💫</p>
+</div>
+
+<div class="scene" id="s4" data-stagger=".7">
+ <div class="msg" data-in><small>CLIENTE</small>Chego em 5 minutos! 🏃</div>
+ <p class="side" data-in>(40 minutos depois) ⏳</p>
+</div>
+
+<div class="scene" id="s5" data-stagger=".8">
+ <h2 data-in>E se o cliente<br>marcasse <b>sozinho,</b><br>só no horário livre?</h2>
+</div>
+
+<div class="scene top sm" id="s6" data-stagger=".5">
+ <div class="chip" data-in>TELA REAL · KORT</div>
+ <h2 data-in>Só aparece o que<br><b>tá livre.</b></h2>
+ <div class="phone" data-in><div class="scr"><img src="horarios.png"></div></div>
+</div>
+
+<div class="scene" id="s7" data-stagger=".5">
+ <div class="kl" data-in><svg><use href="#ki"/></svg><span>KORT</span></div>
+ <h1 data-in style="font-size:84px">Agenda online<br>pra <b>barbearia.</b></h1>
+ <div class="url" data-in>kort.tresktecnologia.com.br</div>
+ <div class="cta" data-in data-pulse=".03"><div class="t">Marca aquele barbeiro 😂</div><div class="s">@tresktecnologia</div></div>
+</div>
+</div>
+<script>
+window.CFG={bpm:128,unit:2,scenes:[4,4,4,4,4,4,4,4],stagger:1};
+</script><script src="../engine.js"></script></body></html>
