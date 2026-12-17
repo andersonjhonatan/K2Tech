@@ -234,3 +234,4 @@ Substitui a semana só de KORT. Plano, legendas e stories: semana-2026-12-14/kfi
 - 2026-12-14 18:17–18:19: linha KFit publicada via Windsor, de uma vez: dica 17878960779638839 · Reels filme do Rafael 18606685819071166 · capa "Mensalidade no Pix" 18141337747573916. Grade conferida: linha 1 KFit (capa | Reels | dica), linha 2 institucionais.
 - 2026-12-15 08:0x: story Bom dia (respeito) publicado via Windsor — tresk-bomdia-2026-12-15.jpg · media id 18355834378266702.
 - 2026-12-16 08:0x: story Bom dia (deus) publicado via Windsor — tresk-bomdia-2026-12-16.jpg · media id 17992415961070332.
+- 2026-12-17 08:0x: story Bom dia (motivacao) publicado via Windsor — tresk-bomdia-2026-12-17.jpg · media id 17936404284427987.

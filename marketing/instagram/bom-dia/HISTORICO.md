@@ -22,3 +22,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-14 | carinho | Elogie hoje alguém de casa por uma coisa pequena. Palavra boa dita cedo aquece o dia inteiro. | 18130739306304584 |
 | 2026-12-15 | respeito | Respeitar também é chegar na hora e cumprir o combinado. O tempo do outro vale tanto quanto o seu. | 18355834378266702 |
 | 2026-12-16 | deus | O Senhor é o meu pastor; nada me faltará. (SALMOS 23:1) | 17992415961070332 |
+| 2026-12-17 | motivacao | Se ontem o movimento foi fraco, hoje é página nova. Arrume o balcão, abra com um sorriso e recomece. | 17936404284427987 |
