@@ -24,3 +24,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-16 | deus | O Senhor é o meu pastor; nada me faltará. (SALMOS 23:1) | 17992415961070332 |
 | 2026-12-17 | motivacao | Se ontem o movimento foi fraco, hoje é página nova. Arrume o balcão, abra com um sorriso e recomece. | 17936404284427987 |
 | 2026-12-18 | carinho | O Natal está chegando: ligue pra aquele parente que mora longe. Saudade matada é presente que não se embrulha. | 18006457923103600 |
+| 2026-12-19 | respeito | Cumprimente pelo nome quem te atende hoje: a moça do caixa, o gari, o motoboy. Respeito começa num bom-dia sincero. | 18101581475136128 |
