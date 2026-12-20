@@ -61,6 +61,8 @@
 - Greyhound – Swedish House Mafia (Reels de 01/12 replanejado para 2026-12-15)
 - Epic – Sandro Silva & Quintino (planejada 2026-12-17)
 - Sandstorm – Darude (Reels produto KORT, planejada 2026-12-19)
+- Popcorn – Hot Butter (POV KFOOD, replanejada 2026-12-22) · Children – Robert Miles (case Sabor da Casa, replanejada 2026-12-24)
+- Spaceman – Hardwell (Reels Réveillon KFOOD, planejada 2026-12-26, 128 BPM)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -238,3 +240,18 @@ Substitui a semana só de KORT. Plano, legendas e stories: semana-2026-12-14/kfi
 - 2026-12-18 08:0x: story Bom dia (carinho) publicado via Windsor — tresk-bomdia-2026-12-18.jpg · media id 18006457923103600.
 - 2026-12-19 08:0x: story Bom dia (respeito) publicado via Windsor — tresk-bomdia-2026-12-19.jpg · media id 18101581475136128.
 - 2026-12-20 08:0x: story Bom dia (deus) publicado via Windsor — tresk-bomdia-2026-12-20.jpg · media id 17922034926491546.
+
+## 20/12 — Revisão semanal (Windsor, posts de 13 a 20/12)
+- Nada novo publicado pelo Anderson no app desde 14/12 (o teaser e o Reels produto KFit de ter/qui não aparecem; stories com figurinha sem registro). Só a linha KFit (14/12) e os bom dia.
+- Alcance até 20/12: Reels KLOJA da grade (13/12) 54 / 1 compart. — o melhor da semana; todo o resto da grade nova (13 e 14/12) ficou entre 9 e 12, sem salvamentos. Reels institucionais 9–11. Linha KFit: dica 11 · Reels Rafael 11 · capa 12.
+- Leitura: o alcance caiu muito depois da reorganização (posts em lote no mesmo dia competem entre si). Reels com telas de produto (KLOJA) e os antigos Reels de lista/dica seguem os únicos que saem da bolha. Semana 21/12: 3 Reels fora da grade em dias separados (ter, qui, sáb), um deles NOVO em formato lista, e o trio da grade só na segunda.
+
+## Semana 21 a 26/12 — SÓ KFOOD (Natal e Réveillon) — AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-21/legendas.md · fontes: semana-2026-12-21/ (arts.html, stories.html, reel-sab.html; shot2.py, render_reel.py, join.sh)
+| Dia | Onde | Post | Arquivos | Música |
+|---|---|---|---|---|
+| Seg 21 12h | Grade (trio) | dica "Cardápio sem foto e sem preço vira 50 perguntas no WhatsApp" · Reels KFOOD 60 s (narrado) · capa "Encomenda com data marcada, sem caderno" | tresk-2026-12-21-1.jpg · tresk-kfood-60s.mp4 + tresk-2026-12-21-2-capa.jpg · tresk-2026-12-21-3.jpg | narração |
+| Ter 22 19h | Fora da grade | Reels POV "você vende comida em dezembro" (LEVE) | tresk-2026-12-10-reels.mp4 + tresk-2026-12-22-reels-capa.jpg | Popcorn – Hot Butter |
+| Qui 24 11h | Fora da grade | Reels case Sabor da Casa (PROVA) | tresk-2026-12-12-reels.mp4 + tresk-2026-12-24-reels-capa.jpg | Children – Robert Miles |
+| Sáb 26 19h | Fora da grade | Reels NOVO "Réveillon: 3 coisas pra organizar as encomendas" (EDUCA) | tresk-2026-12-26-reels.mp4 (+ -capa.jpg), 29,1 s | Spaceman – Hardwell (128 BPM) |
+- Stories: stories/tresk-story-2026-12-21-1..26-2 (14, todos KFOOD, visual D; 24-1 em variante clara; 22-1 post-it).

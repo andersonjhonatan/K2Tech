@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;color:#F5F5F7;font-family:Inter,sans-serif;margin-bottom:40px;--rgb:37,99,235;--ac:#3B82F6}
+.s.food{--rgb:37,99,235;--ac:#3B82F6}
+.s.inst{--rgb:37,99,235;--ac:#3B82F6}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,rgba(37,99,235,.42) 0%,rgba(37,99,235,0) 50%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)}
+.st1,.st2{position:absolute;top:-300px;height:2900px;transform:rotate(32deg)}
+.st1{right:-440px;width:138px;background:linear-gradient(180deg,rgba(var(--rgb),0) 0%,rgba(var(--rgb),.55) 50%,rgba(var(--rgb),0) 100%);opacity:.55}
+.st2{right:-310px;width:30px;background:linear-gradient(180deg,rgba(var(--rgb),0) 0%,rgba(var(--rgb),.9) 50%,rgba(var(--rgb),0) 100%)}
+.in{position:absolute;inset:0;padding:250px 90px 0}
+.top{display:flex;align-items:center;gap:26px}
+.tk{width:84px;height:77px}
+.chip{color:#F5F5F7!important;border-color:rgba(255,255,255,.5)!important;background:rgba(255,255,255,.08)!important}
+.chip{display:inline-flex;align-items:center;gap:12px;font-family:Poppins;font-weight:800;letter-spacing:2px;font-size:34px;color:var(--ac);padding:14px 28px;border-radius:60px;border:3px solid rgba(var(--rgb),.6);background:rgba(var(--rgb),.12)}
+.chip svg{width:36px;height:36px;stroke:var(--ac)}
+.chip img{height:44px}
+.tag{margin-top:60px;font-size:30px;letter-spacing:.2em;font-weight:700;color:var(--ac)}
+h1{font-family:Poppins;font-weight:700;font-size:92px;line-height:1.06;letter-spacing:-2px;margin-top:24px}
+h1 span{color:var(--ac)}
+.lead{margin-top:30px;font-size:42px;line-height:1.4;color:#C9CAD1}
+.ph{margin:56px auto 0;width:470px;height:930px;border-radius:72px;background:#111;padding:14px;box-shadow:0 0 140px rgba(37,99,235,.5),0 0 0 3px rgba(255,255,255,.08)}
+.ph .scr{width:100%;height:100%;border-radius:60px;overflow:hidden}
+.ph img{width:100%;display:block}
+.ph.sm{width:420px;height:780px}
+.thumb{margin:60px auto 0;width:560px;border-radius:30px;overflow:hidden;box-shadow:0 0 120px rgba(37,99,235,.45),0 0 0 3px rgba(255,255,255,.1);transform:rotate(-3deg)}
+.thumb img{width:100%;display:block}
+.thumb.v{width:470px}
+.new{display:inline-block;margin-top:60px;background:#F5F5F7;color:#0B0B0C;border-radius:60px;padding:14px 32px;font-size:30px;font-weight:800;letter-spacing:.14em}
+.foot{position:absolute;left:90px;right:90px;bottom:200px;display:flex;justify-content:space-between;font-size:30px;color:#9A9BA3}
+.slot{height:380px}
+.pi{position:absolute;left:110px;right:110px;top:520px;background:#FDE68A;color:#1F2937;border-radius:8px;padding:90px 70px 110px;transform:rotate(-2.5deg);box-shadow:0 40px 90px rgba(0,0,0,.55);font-family:Caveat,cursive;font-size:96px;line-height:1.12}
+.pi:before{content:"";position:absolute;top:-34px;left:50%;width:220px;height:68px;margin-left:-110px;background:rgba(255,255,255,.55);transform:rotate(3deg)}
+.pi small{display:block;font-family:Inter;font-size:34px;font-weight:600;color:#6B7280;margin-top:40px}
+.lt .bg{background:radial-gradient(circle at 85% 12%,rgba(37,99,235,.18) 0%,rgba(37,99,235,0) 50%),#F5F5F7}
+.lt{color:#0B0B0C}.lt .lead{color:#374151}.lt .foot{color:#6B7280}
+.lt .chip{color:#0B0B0C!important;border-color:rgba(37,99,235,.5)!important;background:rgba(37,99,235,.08)!important}
+.prices{display:flex;flex-direction:column;gap:26px;margin-top:60px}
+.prices div{display:flex;justify-content:space-between;align-items:center;font-size:44px;font-weight:600;border:3px solid rgba(59,130,246,.6);background:rgba(37,99,235,.12);border-radius:30px;padding:34px 44px}
+.prices b{font-family:Poppins;font-size:60px;color:#F5F5F7}
+@font-face{font-family:Caveat;src:url(caveat-latin-700-normal.woff2)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tk" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol><symbol id="tkd" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol>
+<symbol id="sc" viewBox="0 0 24 24"><g fill="none" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></g></symbol>
+<symbol id="ki" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#1463FF"/><g transform="translate(24 27) scale(0.137)"><rect x="0" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#fff"/><rect x="0" y="161" width="215" height="18" fill="#fff"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#0B0D12"/></g></symbol></defs></svg>
+
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="new">POST NOVO NO FEED</div>
+<h1>Seu cardápio<br>tem <span>foto e preço?</span></h1>
+<div class="thumb" style="width:520px"><img src="art-1.jpg"></div>
+</div><div class="foot"><span>Salve a dica 📌</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">ENQUETE · PRA QUEM VENDE COMIDA</div>
+<h1>Seu cardápio<br>tem foto e<br><span>preço de cada<br>prato?</span></h1>
+</div><div class="foot"><span>Responde aí 👇</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">NO KFOOD É ASSIM ✅</div>
+<h1 style="font-size:78px">Foto, preço e<br>porção <span>na tela.</span></h1>
+<div class="lead">O cliente escolhe sozinho e o pedido chega pronto.</div>
+<div class="ph sm"><div class="scr"><img src="telas/3-prato.png"></div></div>
+</div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="pi">Se eu ganhasse R$ 1 por cada "quanto é a marmita?"... 🙃<small>— todo mundo que vende comida em dezembro</small></div>
+<div style="position:absolute;left:90px;right:90px;top:1270px"><h1 style="font-size:70px">No KFOOD, o preço<br>já está <span>no link.</span></h1></div>
+</div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">HOJE · 19H · REELS NOVO</div>
+<h1>POV: você vende<br>comida <span>em dezembro.</span> 🎄</h1>
+<div class="thumb v" style="width:440px"><img src="art-4.jpg"></div>
+</div><div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<h1 style="font-size:80px;margin-top:60px">Encomenda aceita,<br><span>estoque reservado.</span></h1>
+<div class="lead">No painel do KFOOD você aceita ou recusa cada encomenda, com a data marcada.</div>
+<div class="ph sm"><div class="scr"><img src="telas/10-painel-encomendas.png"></div></div>
+</div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">QUIZ · VALENDO NADA 😄</div>
+<h1>Quanto o KFOOD<br>cobra de <span>comissão<br>por pedido?</span></h1>
+</div><div class="foot"><span>Arrisca aí 👇</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">RESPOSTA ✅</div>
+<h1 style="font-size:84px">Zero. <span>0% de<br>comissão.</span></h1>
+<div class="prices"><div>Essencial<b>R$ 49,90<small style="font-size:30px">/mês</small></b></div><div>Profissional<b>R$ 89,90<small style="font-size:30px">/mês</small></b></div></div>
+<div class="lead">15 dias grátis pra testar. Veja o demo no link 👇</div>
+</div></div>
+<div class="s lt"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tkd"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">24 DE DEZEMBRO 🎄</div>
+<h1>Hoje a cozinha<br>é <span>da sua família.</span></h1>
+<div class="lead">Pra quem passou a semana no fogão fazendo a ceia dos outros: boa noite de Natal. Os pedidos de amanhã chegam pelo link do KFOOD. 😉</div>
+<div style="margin-top:110px;display:flex;align-items:center;gap:30px;font-family:Poppins;font-weight:800;font-size:96px"><img src="telas/kfood-mark.webp" style="height:150px">KFOOD</div>
+</div><div class="foot"><span>Feliz Natal</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">HOJE · 11H · REELS NOVO</div>
+<h1>Por dentro do<br>painel do <span>Sabor<br>da Casa.</span></h1>
+<div class="thumb v" style="width:440px"><img src="art-5.jpg"></div>
+</div><div class="foot"><span>Case real · Ibimirim</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">CAIXINHA · CONTA AÍ</div>
+<h1>Qual foi o prato<br>que <span>mais saiu</span><br>no seu Natal?</h1>
+</div><div class="foot"><span>Quem vende comida 🍽️</span><span>@tresktecnologia</span></div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">SEJA QUAL FOR 👇</div>
+<h1 style="font-size:80px">No KFOOD ele vira<br><span>link de pedido.</span></h1>
+<div class="lead">No Réveillon, o cliente pede pelo cardápio, sem 14 mensagens.</div>
+<div class="ph sm"><div class="scr"><img src="telas/1-inicio.png"></div></div>
+</div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<h1 style="font-size:80px;margin-top:60px">Quanto você<br>vendeu <span>no Natal?</span></h1>
+<div class="lead">No KFOOD o relatório mostra as vendas do dia e da semana. Sem somar no caderno.</div>
+<div class="ph sm"><div class="scr"><img src="telas/12-painel-relatorios.png"></div></div>
+</div></div>
+<div class="s "><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in">
+<div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kfood-mark.webp">KFOOD</span></div>
+<div class="tag">HOJE · 19H · REELS NOVO</div>
+<h1>Réveillon:<br><span>3 coisas</span> pra<br>fazer já. 🥂</h1>
+<div class="thumb v" style="width:440px"><img src="art-6.jpg"></div>
+</div><div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+</body></html>
