@@ -240,6 +240,7 @@ Substitui a semana só de KORT. Plano, legendas e stories: semana-2026-12-14/kfi
 - 2026-12-18 08:0x: story Bom dia (carinho) publicado via Windsor — tresk-bomdia-2026-12-18.jpg · media id 18006457923103600.
 - 2026-12-19 08:0x: story Bom dia (respeito) publicado via Windsor — tresk-bomdia-2026-12-19.jpg · media id 18101581475136128.
 - 2026-12-20 08:0x: story Bom dia (deus) publicado via Windsor — tresk-bomdia-2026-12-20.jpg · media id 17922034926491546.
+- 2026-12-21 08:0x: story Bom dia (motivacao) publicado via Windsor — tresk-bomdia-2026-12-21.jpg · media id 18134996209863448.
 
 ## 20/12 — Revisão semanal (Windsor, posts de 13 a 20/12)
 - Nada novo publicado pelo Anderson no app desde 14/12 (o teaser e o Reels produto KFit de ter/qui não aparecem; stories com figurinha sem registro). Só a linha KFit (14/12) e os bom dia.
