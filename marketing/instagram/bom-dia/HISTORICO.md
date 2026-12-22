@@ -27,3 +27,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-19 | respeito | Cumprimente pelo nome quem te atende hoje: a moça do caixa, o gari, o motoboy. Respeito começa num bom-dia sincero. | 18101581475136128 |
 | 2026-12-20 | deus | Lâmpada para os meus pés é tua palavra e luz, para o meu caminho. (SALMOS 119:105) | 17922034926491546 |
 | 2026-12-21 | motivacao | Última semana inteira do ano. Não deixe o cansaço falar mais alto: cada dia bem trabalhado agora é fôlego pra começar 2027. | 18134996209863448 |
+| 2026-12-22 | carinho | Na hora da comida, deixe o celular de lado e pergunte de verdade: como foi seu dia? Carinho também é atenção. | 17988383244128631 |
