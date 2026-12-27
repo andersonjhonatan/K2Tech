@@ -29,3 +29,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-21 | motivacao | Última semana inteira do ano. Não deixe o cansaço falar mais alto: cada dia bem trabalhado agora é fôlego pra começar 2027. | 18134996209863448 |
 | 2026-12-22 | carinho | Na hora da comida, deixe o celular de lado e pergunte de verdade: como foi seu dia? Carinho também é atenção. | 17988383244128631 |
 | 2026-12-23 | respeito | Nem todo mundo tem o mesmo ritmo. Respeite o tempo de quem caminha mais devagar: ninguém fica pra trás quando a gente espera. | 18158586904530820 |
+| 2026-12-27 | respeito | Ninguém precisa ser igual pra caber na mesma mesa. É respeitando a diferença que a mesa cresce. | 18063909569567365 |
