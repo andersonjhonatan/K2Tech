@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Caveat;src:url(caveat-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;color:#F5F5F7;font-family:Inter,sans-serif;margin-bottom:40px;--g:200,169,106}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,rgba(37,99,235,.4) 0%,rgba(37,99,235,0) 50%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)}
+.st1,.st2{position:absolute;top:-300px;height:2900px;transform:rotate(32deg)}
+.st1{right:-440px;width:138px;background:linear-gradient(180deg,rgba(var(--g),0) 0%,rgba(var(--g),.6) 50%,rgba(var(--g),0) 100%);opacity:.55}
+.st2{right:-310px;width:30px;background:linear-gradient(180deg,rgba(var(--g),0) 0%,#E6CC94 50%,rgba(var(--g),0) 100%)}
+.in{position:absolute;inset:0;padding:250px 90px 0}
+.top{display:flex;align-items:center;gap:26px}
+.tk{width:84px;height:77px}
+.chip{display:inline-flex;align-items:center;gap:14px;font-family:Poppins;font-weight:800;letter-spacing:5px;font-size:34px;padding:14px 28px;border-radius:60px;border:3px solid rgba(var(--g),.7);background:rgba(var(--g),.12)}
+.chip img{height:44px}
+.tag{margin-top:60px;font-size:30px;letter-spacing:.2em;font-weight:700;color:#C8A96A}
+h1{font-family:Poppins;font-weight:700;font-size:92px;line-height:1.06;letter-spacing:-2px;margin-top:24px}
+h1 span{color:#E2C78C}
+h1 b{color:#3B82F6}
+.lead{margin-top:30px;font-size:42px;line-height:1.4;color:#C9CAD1}
+.ph{margin:56px auto 0;width:470px;height:930px;border-radius:72px;background:#111;padding:14px;box-shadow:0 0 140px rgba(200,169,106,.3),0 0 0 3px rgba(255,255,255,.08)}
+.ph .scr{width:100%;height:100%;border-radius:60px;overflow:hidden;background:#0e0e11}
+.ph img{width:100%;display:block}
+.ph.sm{width:400px;height:760px}
+.thumb{margin:60px auto 0;width:520px;border-radius:30px;overflow:hidden;box-shadow:0 0 120px rgba(37,99,235,.45),0 0 0 3px rgba(255,255,255,.1);transform:rotate(-3deg)}
+.thumb img{width:100%;display:block}
+.thumb.v{width:450px}
+.new{display:inline-block;margin-top:60px;background:#F5F5F7;color:#0B0B0C;border-radius:60px;padding:14px 32px;font-size:30px;font-weight:800;letter-spacing:.14em}
+.foot{position:absolute;left:90px;right:90px;bottom:200px;display:flex;justify-content:space-between;font-size:30px;color:#9A9BA3}
+.slot{margin:70px auto 0;width:820px;border:4px dashed rgba(255,255,255,.35);border-radius:40px;display:flex;align-items:center;justify-content:center;font-size:30px;letter-spacing:.14em;font-weight:700;color:rgba(255,255,255,.45)}
+.final .slot{border-color:transparent;color:transparent}
+.lst{margin-top:50px;display:grid;gap:22px}
+.lst div{font-size:44px;font-weight:600;padding:26px 34px;border-radius:26px;background:rgba(255,255,255,.06);border:2px solid rgba(var(--g),.35);display:flex;gap:22px;align-items:center}
+.lst i{font-style:normal;font-size:46px}
+/* variante clara */
+.light{background:#F5F5F7;color:#0B0B0C}
+.light .lead{color:#3F3F46}.light h1 span{color:#2563EB}
+.light .chip{color:#0B0B0C;background:#fff;border-color:#C8A96A}
+.light .lst div{background:#fff;border-color:#E4E4E7;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.light .foot{color:#71717A}
+/* post-it */
+.pi{position:absolute;left:130px;top:430px;width:820px;height:820px;background:#FDE68A;transform:rotate(-4deg);box-shadow:0 40px 90px rgba(0,0,0,.55);padding:90px 70px;color:#1c1917;font-family:Caveat;font-size:120px;line-height:1.05}
+.pi:before{content:"";position:absolute;left:300px;top:-30px;width:220px;height:70px;background:rgba(255,255,255,.55);transform:rotate(3deg)}
+.pi small{display:block;font-family:Inter;font-size:32px;font-weight:600;margin-top:60px;color:#57534e}
+.photo{margin:60px auto 0;width:780px;height:820px;border-radius:40px;border:4px dashed rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;text-align:center;font-size:34px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.45)}
+.final .photo{border-color:rgba(255,255,255,.08);color:transparent;background:rgba(255,255,255,.03)}
+</style></head><body class="final">
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tk" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol>
+<symbol id="tkd" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#0B0B0C"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol></defs></svg>
+<script src="screens.js"></script>
+<template id="hd"><div class="top"><svg class="tk"><use href="#tk"/></svg><span class="chip"><img src="telas/kloja-tag.svg">KLOJA</span></div></template>
+
+<!-- SEG 28 · 1 · enquete (Anderson) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">PERGUNTA RÁPIDA</div>
+ <h1>Sua loja vende <span>fiado?</span> 📒</h1>
+ <p class="lead">Responde aí, sem julgamento 😅</p>
+ <div class="slot" style="height:420px">FIGURINHA ENQUETE AQUI</div></div>
+ <div class="foot"><span>Toque pra responder</span><span>@tresktecnologia</span></div></div>
+
+<!-- SEG 28 · 2 · resposta + link (Anderson) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">A RESPOSTA</div>
+ <h1>Fiado no caderno? <span>→ KLOJA.</span></h1>
+ <p class="lead">Quem deve, quanto e quando vence, num painel só.</p>
+ <div class="ph sm"><div class="scr cred" style="zoom:1.0"></div></div>
+ <div class="slot" style="height:150px;margin-top:40px">FIGURINHA LINK AQUI</div></div></div>
+
+<!-- SEG 28 · 3 · aviso post novo (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="new">POST NOVO NO FEED</div>
+ <h1>Fiado sem data <span>vira fiado sem fim.</span></h1>
+ <div class="thumb"><img src="art-1.jpg"></div></div>
+ <div class="foot"><span>Salve a dica 📌</span><span>@tresktecnologia</span></div></div>
+
+<!-- TER 29 · 1 · dica clara (eu) -->
+<div class="s light"><div class="in">
+ <div class="top"><svg class="tk"><use href="#tkd"/></svg><span class="chip"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="tag" style="color:#2563EB">DICA DE JANEIRO</div>
+ <h1>Cobre com data, <span>não com vergonha.</span></h1>
+ <div class="lst"><div><i>📅</i>Combine o dia de cada parcela</div><div><i>🔔</i>Lembre um dia antes, com educação</div><div><i>✅</i>Deu baixa? Mostre que tá quitado</div></div>
+ <p class="lead" style="margin-top:50px">No <b style="color:#0B0B0C">KLOJA</b>, cada parcela tem data e a cliente acompanha pelo app Meu Crediário.</p></div>
+ <div class="foot"><span>tresktecnologia.com.br/kloja</span><span>@tresktecnologia</span></div></div>
+
+<!-- TER 29 · 2 · aviso Reels 19h (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">HOJE · 19H · REELS NOVO</div>
+ <h1>Janeiro na loja: <span>3 coisas pra fazer já.</span></h1>
+ <div class="thumb v"><img src="art-4.jpg"></div></div>
+ <div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+
+<!-- QUA 30 · 1 · bastidor + caixinha (Anderson, com foto dele) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">BASTIDORES · FECHANDO 2026</div>
+ <h1>O que sua loja <span>precisa em 2027?</span></h1>
+ <div class="photo" style="height:640px">SUA FOTO AQUI<br>(no computador, com o KLOJA aberto)</div>
+ <div class="slot" style="height:260px;margin-top:40px">FIGURINHA CAIXINHA AQUI</div></div></div>
+
+<!-- QUA 30 · 2 · resposta + link (Anderson) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">O QUE JÁ CABE NO KLOJA</div>
+ <h1>Sua loja inteira, <span>num sistema só.</span></h1>
+ <div class="lst"><div><i>🛍️</i>Catálogo online com foto e preço</div><div><i>🧾</i>Caixa (PDV) no balcão</div><div><i>📦</i>Estoque que baixa sozinho</div><div><i>📒</i>Crediário próprio + app Meu Crediário</div></div>
+ <p class="lead">R$ 59, 99 ou 149 por mês · 10 dias grátis</p>
+ <div class="slot" style="height:150px;margin-top:50px">FIGURINHA LINK AQUI</div></div></div>
+
+<!-- QUA 30 · 3 · post-it (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div></div>
+ <div class="pi">"Anota aí que em janeiro eu acerto."<small>— toda cliente, dia 31 🥂</small></div>
+ <div style="position:absolute;left:90px;right:90px;top:1400px"><h1 style="font-size:70px">Anota, sim. <span>Mas no KLOJA,</span> com data e parcela.</h1></div>
+ <div class="foot"><span>tresktecnologia.com.br/kloja</span><span>@tresktecnologia</span></div></div>
+
+<!-- QUI 31 · 1 · aviso Reels 11h (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">HOJE · 11H · REELS NOVO</div>
+ <h1>POV: você tem loja <span>e é 31 de dezembro</span> 😅</h1>
+ <div class="thumb v"><img src="art-5.jpg"></div></div>
+ <div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+
+<!-- QUI 31 · 2 · feliz 2027 (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div style="font-size:200px;margin-top:140px">🥂</div>
+ <h1 style="font-size:110px">Que 2027 venha com <span>mais venda</span> e <b>menos caderno.</b></h1>
+ <p class="lead" style="margin-top:50px">Feliz Ano-Novo de toda a TresK pra você e pra sua loja. ✨</p></div>
+ <div class="foot"><span>KLOJA · sistema para lojas</span><span>@tresktecnologia</span></div></div>
+
+<!-- SEX 01 · 1 · quiz (Anderson) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">QUIZ DE ANO NOVO</div>
+ <h1>No KLOJA, como a cliente sabe <span>quanto deve?</span> 🤔</h1>
+ <div class="slot" style="height:460px">FIGURINHA ENQUETE (COM RESPOSTA CERTA) AQUI</div></div>
+ <div class="foot"><span>Toque pra responder</span><span>@tresktecnologia</span></div></div>
+
+<!-- SEX 01 · 2 · resposta Meu Crediário + link (Anderson) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">RESPOSTA: PELO CELULAR ✅</div>
+ <h1>App <span>Meu Crediário:</span> parcelas e Pix na mão dela.</h1>
+ <div class="ph sm" style="margin-top:44px"><div class="scr"><img src="telas/mc-telas-inicio.png"></div></div>
+ <div class="slot" style="height:150px;margin-top:40px">FIGURINHA LINK AQUI</div></div></div>
+
+<!-- SÁB 02 · 1 · checklist (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">PRIMEIRO SÁBADO DE 2027</div>
+ <h1>Antes de abrir <span>a loja hoje:</span></h1>
+ <div class="lst"><div><i>☐</i>Caixa aberto no sistema</div><div><i>☐</i>Novidades no catálogo online</div><div><i>☐</i>Ver quem tem parcela vencendo</div><div><i>☐</i>Link do catálogo no status</div></div>
+ <p class="lead">No KLOJA, tudo isso fica na mesma tela. 📲</p></div>
+ <div class="foot"><span>tresktecnologia.com.br/kloja</span><span>@tresktecnologia</span></div></div>
+
+<!-- SÁB 02 · 2 · aviso Reels case Divina (eu) -->
+<div class="s"><div class="bg"></div><div class="st1"></div><div class="st2"></div><div class="in"><div class="h"></div>
+ <div class="tag">HOJE · 19H · CASE REAL</div>
+ <h1>A loja da Divina Baby <span>saiu do caderno.</span></h1>
+ <div class="thumb v"><img src="art-6.jpg"></div></div>
+ <div class="foot"><span>Ativa o lembrete 🔔</span><span>@tresktecnologia</span></div></div>
+
+<script>
+const hd=document.getElementById('hd').innerHTML;document.querySelectorAll('.h').forEach(e=>e.outerHTML=hd);
+document.querySelectorAll('.cred').forEach(e=>e.innerHTML=SCR_CRED);
+if(location.hash=='#final')document.body.classList.add('final');
+document.querySelectorAll('.final .s').forEach(()=>{});
+</script>
+</body></html>

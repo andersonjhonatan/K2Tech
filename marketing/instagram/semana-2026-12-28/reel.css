@@ -1,0 +1,8 @@
+.phone{align-self:center;width:500px;height:960px;border-radius:76px;background:#1a1a1d;padding:16px;box-shadow:0 50px 140px rgba(0,0,0,.6),0 0 0 2px rgba(255,255,255,.08);margin-top:46px}
+.phone .scr{width:100%;height:100%;border-radius:60px;overflow:hidden;background:#fff}
+.phone img{width:100%;display:block}
+.scene.top{justify-content:flex-start;padding-top:250px}
+.step{display:inline-flex;align-items:center;gap:22px;align-self:flex-start;font-family:Poppins;font-weight:700;font-size:40px;color:#C8A96A;letter-spacing:.06em}
+.step i{font-style:normal;width:76px;height:76px;border-radius:50%;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:center;font-size:42px}
+.sm h2{font-size:80px}
+.chip{align-self:flex-start;background:#C8A96A;color:#0B0B0C;font-weight:800;font-size:32px;letter-spacing:.14em;border-radius:999px;padding:12px 30px;margin-bottom:26px}

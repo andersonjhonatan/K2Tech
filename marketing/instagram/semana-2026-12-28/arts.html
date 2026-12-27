@@ -1,0 +1,108 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333}
+.s{position:relative;overflow:hidden;color:#F5F5F7;font-family:Inter,sans-serif;margin-bottom:40px;--g:200,169,106}
+.f{width:1080px;height:1440px}.v{width:1080px;height:1920px}
+.bg{position:absolute;inset:0}
+.st1,.st2{position:absolute;top:-560px;height:3000px;transform:rotate(32deg)}
+.st1{width:138px;background:linear-gradient(180deg,rgba(var(--g),0) 0%,rgba(var(--g),.75) 45%,rgba(var(--g),0) 100%);opacity:.55}
+.st2{width:30px;background:linear-gradient(180deg,rgba(var(--g),0) 0%,#E6CC94 50%,rgba(var(--g),0) 100%)}
+.top{position:absolute;left:84px;top:84px;display:flex;align-items:center;gap:30px}
+.tk{width:90px;height:82.5px}
+.kl{display:inline-flex;align-items:center;gap:16px;font-family:Poppins;font-weight:800;letter-spacing:6px;color:#F5F5F7}
+.kl img{height:48px}
+.chip{font-size:36px;padding:14px 30px;border-radius:60px;background:rgba(var(--g),.12);border:3px solid rgba(var(--g),.7)}
+.q{position:absolute;left:66px;top:186px;font-family:Poppins;font-weight:800;font-size:360px;line-height:1;color:#C8A96A}
+.dt{position:absolute;left:84px;width:880px;top:560px;font-family:Poppins;font-weight:700;font-size:96px;line-height:1.06;letter-spacing:-2px}
+.dt span{color:#E2C78C}
+.dt small{display:block;margin-top:44px;font-family:Inter;font-weight:500;font-size:42px;line-height:1.4;letter-spacing:0;color:#C9CAD1}
+.bar{width:132px;height:12px;border-radius:6px;background:#2563EB;margin-top:42px}
+.foot{position:absolute;left:84px;right:84px;bottom:84px;display:flex;justify-content:space-between;font-size:34px;font-weight:600;color:#A1A1AA}
+.pill{position:absolute;right:84px;top:90px;font-size:31px;font-weight:800;letter-spacing:5px;padding:21px 34px;border-radius:60px;border:4.5px solid #C8A96A;color:#F5F5F7;background:rgba(var(--g),.2)}
+.big{position:absolute;left:84px;top:300px;display:flex;align-items:center;gap:44px}
+.big img{height:220px;filter:drop-shadow(0 0 60px rgba(200,169,106,.55))}
+.big span{font-family:Poppins;font-weight:800;font-size:170px;letter-spacing:10px}
+.ct{position:absolute;left:90px;width:880px;top:650px;font-family:Poppins;font-weight:600;font-size:80px;line-height:1.14}
+.ct span{color:#E2C78C}
+.price{position:absolute;left:90px;top:1080px;display:flex;gap:22px}
+.price div{font-size:38px;font-weight:700;border:3px solid rgba(59,130,246,.75);background:rgba(37,99,235,.16);border-radius:999px;padding:16px 32px}
+.ph{position:absolute;left:50%;top:380px;transform:translateX(-50%);width:490px;height:1036px;border-radius:84px;background:#111;padding:16px;box-shadow:0 0 160px rgba(200,169,106,.35),0 0 0 3px rgba(255,255,255,.08)}
+.ph .scr{width:100%;height:100%;border-radius:70px;overflow:hidden;background:#fff}
+.ph img{width:100%;display:block}
+.rt{position:absolute;left:80px;right:80px;top:1480px;text-align:center;font-family:Poppins;font-weight:700;font-size:74px;line-height:1.1;letter-spacing:-1.5px}
+.rt span{color:#E2C78C}
+.rl{position:absolute;left:0;right:0;top:270px;display:flex;justify-content:center}
+.rl .kl{font-size:52px}
+.bub{position:absolute;left:110px;right:110px;background:#1E293B;border-radius:40px;padding:34px 44px;font-size:54px;font-weight:600;line-height:1.3;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.bub small{display:block;font-size:26px;letter-spacing:.16em;color:#93A4BF;font-weight:700;margin-bottom:12px}
+.n3{position:absolute;left:0;right:0;top:420px;text-align:center;font-family:Poppins;font-weight:800;font-size:620px;line-height:1;color:transparent;-webkit-text-stroke:6px #C8A96A;filter:drop-shadow(0 0 60px rgba(200,169,106,.35))}
+.lst{position:absolute;left:150px;right:150px;top:1120px;display:grid;gap:22px}
+.lst div{font-size:44px;font-weight:700;padding:22px 34px;border-radius:24px;background:rgba(255,255,255,.06);border:2px solid rgba(var(--g),.35)}
+.lst i{font-style:normal;color:#C8A96A;margin-right:18px}
+.dv{position:absolute;right:150px;top:330px;width:190px;height:190px;border-radius:50%;background:#fff;padding:10px;box-shadow:0 0 60px rgba(255,255,255,.25)}
+.dv img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tk" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol></defs></svg>
+<script src="screens.js"></script>
+<script>const BG=(x,y)=>`background:radial-gradient(circle at ${x}% ${y}%,rgba(37,99,235,.38) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)`;</script>
+
+<!-- 1 · dica KLOJA (grade, coluna da direita) -->
+<div class="s f">
+ <div class="bg" style="background:radial-gradient(circle at 15% 15%,rgba(37,99,235,.38) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="st1" style="right:-380px"></div><div class="st2" style="right:-250px"></div>
+ <div class="top"><svg class="tk"><use href="#tk"/></svg><span class="kl chip"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="q">“</div>
+ <div class="dt">Fiado sem data <span>vira fiado sem fim.</span><small>Anote quanto, quem e quando vence. Cobrar com data é combinado, não é vergonha.</small><div class="bar"></div></div>
+ <div class="foot"><span>DICA · KLOJA</span><span>Salve para janeiro</span></div>
+</div>
+
+<!-- 2 · capa KLOJA (grade, coluna da esquerda) -->
+<div class="s f">
+ <div class="bg" style="background:radial-gradient(circle at 85% 30%,rgba(37,99,235,.38) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="st1" style="right:-330px"></div><div class="st2" style="right:-200px"></div>
+ <div class="top"><svg class="tk"><use href="#tk"/></svg></div>
+ <div class="pill">10 DIAS GRÁTIS</div>
+ <div class="big"><img src="telas/kloja-tag.svg"><span>KLOJA</span></div>
+ <div class="ct">Catálogo, caixa, estoque e crediário. <span>Sua loja num sistema só.</span></div>
+ <div class="price"><div>A partir de R$ 59/mês</div><div>10 dias grátis</div></div>
+ <div class="foot" style="font-weight:500;font-size:37px"><span>Sistema para lojas · feito pela TresK</span></div>
+</div>
+
+<!-- 3 · capa Reels da grade (meio): Rita e Joana -->
+<div class="s v">
+ <div class="bg" style="background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.4) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="rl"><span class="kl"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="ph"><div class="scr" id="cred" style="background:#0e0e11;zoom:1.22"></div></div>
+ <div class="rt">"Caderno? Mulher, <span>eu aposentei o meu."</span> 😂</div>
+</div>
+
+<!-- 4 · capa Reels TER (fora da grade): 3 coisas em janeiro -->
+<div class="s v">
+ <div class="bg" style="background:radial-gradient(circle at 50% 35%,rgba(37,99,235,.42) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="st1" style="right:-420px"></div><div class="st2" style="right:-290px"></div>
+ <div class="rl"><span class="kl"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="n3">3</div>
+ <div class="lst"><div><i>1</i>Cobre o fiado de dezembro</div><div><i>2</i>Conte o que sobrou</div><div><i>3</i>Atualize o catálogo</div></div>
+ <div class="rt" style="top:1540px;font-size:68px">Janeiro na loja: <span>faça isso já.</span></div>
+</div>
+
+<!-- 5 · capa Reels QUI (fora da grade): POV 31/12 -->
+<div class="s v">
+ <div class="bg" style="background:radial-gradient(circle at 50% 35%,rgba(37,99,235,.42) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="rl"><span class="kl"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="bub" style="top:560px;transform:rotate(-3deg)"><small>CLIENTE · 31/12, 17H48</small>Bota no fiado que em janeiro eu acerto 😅🥂</div>
+ <div class="bub" style="top:900px;left:330px;right:90px;background:#C8A96A;color:#0B0B0C;transform:rotate(2deg)"><small style="color:#3d3420">VOCÊ</small>📒😶</div>
+ <div class="rt" style="top:1300px;font-size:96px">POV: você tem loja <span>e é 31 de dezembro</span></div>
+</div>
+
+<!-- 6 · capa Reels SÁB (fora da grade): case Divina Baby -->
+<div class="s v">
+ <div class="bg" style="background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.4) 0%,rgba(37,99,235,0) 55%),linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)"></div>
+ <div class="rl"><span class="kl"><img src="telas/kloja-tag.svg">KLOJA</span></div>
+ <div class="ph"><div class="scr"><img src="telas/mc-telas-inicio.png"></div></div>
+ <div class="dv"><img src="telas/logo-divina-baby.png"></div>
+ <div class="rt">A loja da Divina Baby <span>saiu do caderno.</span></div>
+</div>
+<script>document.getElementById('cred').innerHTML=SCR_CRED;</script>
+</body></html>

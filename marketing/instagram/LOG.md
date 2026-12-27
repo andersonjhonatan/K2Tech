@@ -63,6 +63,8 @@
 - Sandstorm – Darude (Reels produto KORT, planejada 2026-12-19)
 - Popcorn – Hot Butter (POV KFOOD, replanejada 2026-12-22) · Children – Robert Miles (case Sabor da Casa, replanejada 2026-12-24)
 - Spaceman – Hardwell (Reels Réveillon KFOOD, planejada 2026-12-26, 128 BPM)
+- Tremor – Dimitri Vegas & Like Mike, Martin Garrix (Reels KLOJA janeiro, planejada 2026-12-29, 128 BPM)
+- Proxy – Martin Garrix (Reels POV KLOJA 31/12, planejada 2026-12-31, 128 BPM)
 - Xote da Alegria – Falamansa e Velha Infância – Tribalistas: preparadas e descartadas em 24/11 (não são instrumentais)
 
 ## Próximos temas (plano inicial dos 9 primeiros posts)
@@ -259,3 +261,18 @@ Plano, legendas e stories: semana-2026-12-21/legendas.md · fontes: semana-2026-
 | Qui 24 11h | Fora da grade | Reels case Sabor da Casa (PROVA) | tresk-2026-12-12-reels.mp4 + tresk-2026-12-24-reels-capa.jpg | Children – Robert Miles |
 | Sáb 26 19h | Fora da grade | Reels NOVO "Réveillon: 3 coisas pra organizar as encomendas" (EDUCA) | tresk-2026-12-26-reels.mp4 (+ -capa.jpg), 29,1 s | Spaceman – Hardwell (128 BPM) |
 - Stories: stories/tresk-story-2026-12-21-1..26-2 (14, todos KFOOD, visual D; 24-1 em variante clara; 22-1 post-it).
+
+## 27/12 — Revisão semanal (Windsor, posts de 13 a 27/12)
+- A semana KFOOD de 21–26/12 (plano desta rotina) não foi publicada. Em vez dela, o Anderson publicou pelo app em 23/12 uma linha KFOOD própria, em tom "tu/teu" e CTA "Comenta KFOOD que eu te mando na DM": carrossel 18080759828480108 (https://www.instagram.com/p/DhTcGMSjknC/, alcance 8) · imagem "15 dias grátis, sem cartão" 18587301751079423 (https://www.instagram.com/p/DhTd4tYiZKA/, 8) · imagem "cardápio num link só" 18028574960952371 (https://www.instagram.com/p/DhTd96wCeL0/, 9).
+- Alcance até 27/12: Reels KLOJA da grade (13/12) 54 / 1 compart. segue o melhor desde a reorganização; o resto da grade fica entre 8 e 15, sem salvamentos. Nenhum Reels fora da grade foi publicado desde 04/12.
+- Leitura: posts em lote no mesmo dia ficam abaixo de 15 de alcance; Reels de produto com telas (KLOJA) e Reels de lista/dica são os que alcançam. Semana 28/12: semana KLOJA (o produto que mais alcançou e o único sem semana no perfil novo), 2 Reels NOVOS fora da grade (lista e POV) e CTA "Comenta KLOJA" no estilo do Anderson.
+
+## Semana 28/12 a 02/01 — SÓ KLOJA (virada do ano na loja) — AGUARDANDO APROVAÇÃO
+Plano, legendas e stories: semana-2026-12-28/legendas.md · fontes: semana-2026-12-28/ (arts.html, stories.html, stories-final.html, reel-ter.html, reel-qui.html)
+| Dia | Onde | Post | Arquivos | Música |
+|---|---|---|---|---|
+| Seg 28 12h | Grade (trio) | dica "Fiado sem data vira fiado sem fim" · Reels Rita e Joana (diálogo narrado) · capa "Sua loja num sistema só" (R$ 59, 10 dias grátis) | tresk-2026-12-28-1.jpg · tresk-kloja-conversa-vozes.mp4 + tresk-2026-12-28-2-capa.jpg · tresk-2026-12-28-3.jpg | narração |
+| Ter 29 19h | Fora da grade | Reels NOVO "Janeiro na loja: 3 coisas pra fazer já" (EDUCA) | tresk-2026-12-29-reels.mp4 (+ -capa.jpg), 29,1 s | Tremor (128 BPM) |
+| Qui 31 11h | Fora da grade | Reels NOVO "POV: você tem loja e é 31 de dezembro" (LEVE) | tresk-2026-12-31-reels.mp4 (+ -capa.jpg), 29,1 s | Proxy – Martin Garrix (128 BPM) |
+| Sáb 02/01 19h | Fora da grade | Reels case Divina Baby narrado (PROVA) | tresk-2026-11-28-reels-narrado.mp4 + tresk-2027-01-02-reels-capa.jpg | voz Elvis |
+- Stories: stories/tresk-story-2026-12-28-1..2027-01-02-2 (14, todos KLOJA; 29-1 variante clara; 30-3 post-it; 30-1 bastidor com foto do Anderson).

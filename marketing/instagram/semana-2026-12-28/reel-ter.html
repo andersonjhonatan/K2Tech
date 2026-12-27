@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base-dark.css"><link rel="stylesheet" href="reel.css"><link rel="stylesheet" href="reel-common.css"></head><body><div id="stage"><div id="glow"></div><div class="st1"></div><div class="st2"></div>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="tk" viewBox="0 0 376 345"><rect x="0" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="85" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="170" y="22" width="48" height="301" rx="6" fill="#F5F5F7"/><rect x="0" y="161" width="215" height="18" fill="#1463FF"/><polygon points="340,0 375,30 262,170 375,310 340,340 205,170" fill="#1463FF"/></symbol></defs></svg>
+<div class="scene" id="s0" data-stagger="1.2">
+ <div class="icon" data-in data-pulse=".08">🛍️</div>
+ <h1 data-in>Janeiro na loja<br>é <b class="g">parado?</b></h1>
+ <h2 data-in style="margin-top:30px;font-size:80px">Ou é a melhor hora de<br><b>arrumar a casa?</b></h2>
+</div>
+<div class="scene top sm" id="s1" data-stagger=".9">
+ <div class="step" data-in><i>1</i>COBRE O FIADO DE DEZEMBRO</div>
+ <h2 data-in style="margin-top:18px">Quem deve, quanto<br>e <b>quando vence</b></h2>
+ <div class="phone app" data-in><div class="scr" id="cred" style="zoom:1.0"></div></div>
+</div>
+<div class="scene" id="s2" data-stagger="1">
+ <div class="step" data-in><i>2</i>CONTE O QUE SOBROU</div>
+ <h2 data-in style="margin-top:30px">O que encalhou<br>no Natal vira<br><b>promoção de janeiro</b> 🏷️</h2>
+ <p data-in>Estoque contado = dinheiro que você enxerga.</p>
+</div>
+<div class="scene top sm" id="s3" data-stagger=".9">
+ <div class="step" data-in><i>3</i>ATUALIZE O CATÁLOGO</div>
+ <h2 data-in style="margin-top:18px">Volta às aulas vem aí:<br><b>foto e preço no link</b></h2>
+ <div class="phone" data-in><div class="scr" id="cat" style="zoom:1.0"></div></div>
+</div>
+<div class="scene top sm" id="s4" data-stagger=".9">
+ <div class="chip" data-in>NO KLOJA É ASSIM</div>
+ <h2 data-in style="font-size:70px">Venda no caixa baixa<br>o estoque, e a cliente<br><b>vê o crediário no celular.</b></h2>
+ <div class="phone" data-in><div class="scr"><img class="pan" src="telas/mc-telas-inicio.png"></div></div>
+</div>
+<div class="scene" id="s5" data-stagger="1.1">
+ <svg class="tk" data-in><use href="#tk"/></svg>
+ <div class="kl" data-in><img src="telas/kloja-tag.svg">KLOJA</div>
+ <h1 data-in style="font-size:80px">Catálogo, caixa,<br>estoque e crediário.<br><b class="g">Num sistema só.</b></h1>
+ <div class="price" data-in><div>A partir de R$ 59/mês</div><div>10 dias grátis</div></div>
+ <div class="cta" data-in><div class="t">Conheça o KLOJA 👇</div><div class="s">tresktecnologia.com.br/kloja</div></div>
+</div>
+</div>
+<script src="screens.js"></script>
+<script>
+document.getElementById('cred').innerHTML=SCR_CRED;document.getElementById('cat').innerHTML=SCR_CAT;
+window.CFG={bpm:128,scenes:[8,8,8,8,8,12],stagger:1,extra:(t,beat,pulse,SC)=>{
+  SC.forEach(([a,b],i)=>{const im=document.querySelector('#s'+i+' .pan'); if(!im) return;
+    const k=Math.max(0,Math.min(1,(beat-a-2.5)/5)); const sh=im.offsetHeight-im.parentNode.offsetHeight;
+    im.style.transform=`translateY(${-Math.max(0,sh)*0.5*k}px)`;});
+  if(beat>=40){const c=document.querySelector('#s5 .cta');c.style.boxShadow=`0 0 ${40+50*pulse}px rgba(37,99,235,${.3+.35*pulse})`;}
+}};
+</script><script src="engine.js"></script></body></html>

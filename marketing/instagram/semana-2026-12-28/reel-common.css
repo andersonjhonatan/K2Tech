@@ -1,0 +1,17 @@
+#stage{background:linear-gradient(160deg,#0A1230 0%,#05070D 55%,#000 100%)}
+#glow{background:radial-gradient(900px 900px at 85% 10%,rgba(37,99,235,.42) 0%,rgba(37,99,235,0) 60%),radial-gradient(700px 700px at 5% 95%,rgba(37,99,235,.16) 0%,rgba(0,0,0,0) 60%)}
+.st1,.st2{position:absolute;top:-500px;height:3200px;transform:rotate(32deg)}
+.st1{right:-380px;width:138px;background:linear-gradient(180deg,rgba(200,169,106,0) 0%,rgba(200,169,106,.7) 50%,rgba(200,169,106,0) 100%);opacity:.55}
+.st2{right:-250px;width:30px;background:linear-gradient(180deg,rgba(200,169,106,0) 0%,#E6CC94 50%,rgba(200,169,106,0) 100%)}
+.g{color:#E2C78C}
+.kl{display:flex;align-items:center;gap:30px;font-family:Poppins;font-weight:800;font-size:120px;letter-spacing:10px;margin-bottom:24px}
+.kl img{height:150px;filter:drop-shadow(0 0 40px rgba(200,169,106,.6))}
+.tk{width:120px;height:110px;margin-bottom:50px}
+.price{display:flex;gap:20px;margin-top:40px;flex-wrap:wrap}
+.price div{font-size:36px;font-weight:700;border:3px solid rgba(200,169,106,.7);background:rgba(200,169,106,.14);border-radius:999px;padding:14px 28px}
+.cta .s{font-size:38px}
+.phone.app .scr{background:#0e0e11}
+.bub{background:#1E293B;border-radius:40px;padding:34px 44px;font-size:56px;font-weight:600;line-height:1.3;box-shadow:0 30px 80px rgba(0,0,0,.5);margin-top:40px;max-width:860px}
+.bub small{display:block;font-size:26px;letter-spacing:.16em;color:#93A4BF;font-weight:700;margin-bottom:12px}
+.bub.me{align-self:flex-end;background:#C8A96A;color:#0B0B0C}
+.bub.me small{color:#3d3420}
