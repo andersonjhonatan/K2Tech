@@ -30,3 +30,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-22 | carinho | Na hora da comida, deixe o celular de lado e pergunte de verdade: como foi seu dia? Carinho também é atenção. | 17988383244128631 |
 | 2026-12-23 | respeito | Nem todo mundo tem o mesmo ritmo. Respeite o tempo de quem caminha mais devagar: ninguém fica pra trás quando a gente espera. | 18158586904530820 |
 | 2026-12-27 | respeito | Ninguém precisa ser igual pra caber na mesma mesa. É respeitando a diferença que a mesa cresce. | 18063909569567365 |
+| 2026-12-28 | deus | Até aqui nos ajudou o Senhor. (1 SAMUEL 7:12) | 18131222866681459 |

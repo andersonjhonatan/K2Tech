@@ -276,3 +276,4 @@ Plano, legendas e stories: semana-2026-12-28/legendas.md · fontes: semana-2026-
 | Qui 31 11h | Fora da grade | Reels NOVO "POV: você tem loja e é 31 de dezembro" (LEVE) | tresk-2026-12-31-reels.mp4 (+ -capa.jpg), 29,1 s | Proxy – Martin Garrix (128 BPM) |
 | Sáb 02/01 19h | Fora da grade | Reels case Divina Baby narrado (PROVA) | tresk-2026-11-28-reels-narrado.mp4 + tresk-2027-01-02-reels-capa.jpg | voz Elvis |
 - Stories: stories/tresk-story-2026-12-28-1..2027-01-02-2 (14, todos KLOJA; 29-1 variante clara; 30-3 post-it; 30-1 bastidor com foto do Anderson).
+- 2026-12-28 08h: story Bom dia (deus) "Até aqui nos ajudou o Senhor." (1 SAMUEL 7:12) · public/instagram/bom-dia/tresk-bomdia-2026-12-28.jpg · media id 18131222866681459
