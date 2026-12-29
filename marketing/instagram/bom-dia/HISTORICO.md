@@ -31,3 +31,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-23 | respeito | Nem todo mundo tem o mesmo ritmo. Respeite o tempo de quem caminha mais devagar: ninguém fica pra trás quando a gente espera. | 18158586904530820 |
 | 2026-12-27 | respeito | Ninguém precisa ser igual pra caber na mesma mesa. É respeitando a diferença que a mesa cresce. | 18063909569567365 |
 | 2026-12-28 | deus | Até aqui nos ajudou o Senhor. (1 SAMUEL 7:12) | 18131222866681459 |
+| 2026-12-29 | motivacao | Antes do ano acabar, anote o que deu certo em 2026. Essa lista é a prova de que você dá conta de 2027. | 18114921551349074 |
