@@ -278,3 +278,4 @@ Plano, legendas e stories: semana-2026-12-28/legendas.md · fontes: semana-2026-
 - Stories: stories/tresk-story-2026-12-28-1..2027-01-02-2 (14, todos KLOJA; 29-1 variante clara; 30-3 post-it; 30-1 bastidor com foto do Anderson).
 - 2026-12-28 08h: story Bom dia (deus) "Até aqui nos ajudou o Senhor." (1 SAMUEL 7:12) · public/instagram/bom-dia/tresk-bomdia-2026-12-28.jpg · media id 18131222866681459
 - 2026-12-29 08h: story Bom dia (motivacao) "Antes do ano acabar, anote o que deu certo em 2026. Essa lista é a prova de que você dá conta de 2027." · public/instagram/bom-dia/tresk-bomdia-2026-12-29.jpg · media id 18114921551349074
+- 2026-12-30 08h: story Bom dia (carinho) "Antes de 2026 acabar, diga obrigado a quem segurou sua mão este ano. Gratidão falada em voz alta vira abraço." · public/instagram/bom-dia/tresk-bomdia-2026-12-30.jpg · media id 18135310855885651
