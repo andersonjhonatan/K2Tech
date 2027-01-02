@@ -35,3 +35,4 @@ Não repetir frase nem versículo já usados abaixo. Frases originais (nunca cop
 | 2026-12-30 | carinho | Antes de 2026 acabar, diga obrigado a quem segurou sua mão este ano. Gratidão falada em voz alta vira abraço. | 18135310855885651 |
 | 2026-12-31 | respeito | Na virada, festeje lembrando do vizinho: a criança, o idoso e os bichos que se assustam com o barulho. Respeito também é cuidado. | 18035416043692055 |
 | 2027-01-01 | deus | Eis que faço novas todas as coisas. (APOCALIPSE 21:5) | 18665788198046536 |
+| 2027-01-02 | motivacao | Primeiro sábado do ano. Anote uma meta pequena, arrume a vitrine e abra as portas com coragem: 2027 começa no seu balcão. | 18120567326147441 |
